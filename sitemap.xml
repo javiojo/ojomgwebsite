@@ -1,7 +1,41 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://ojomg.com/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/en/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/diseno-de-paginas-web/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ojomg.com/seo-puerto-rico/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ojomg.com/rotulacion-y-letreros/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ojomg.com/manejo-de-redes-sociales/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ojomg.com/google-workspace/</loc>
+    <lastmod>2026-11-30</lastmod>
+  </url>
+  <url>
+    <loc>https://ojomg.com/inteligencia-artificial/</loc>
     <lastmod>2026-11-30</lastmod>
   </url>
 </urlset>
