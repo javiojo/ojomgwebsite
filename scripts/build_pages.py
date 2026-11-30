@@ -15,7 +15,7 @@ CSS = re.search(r"<style>(.*?)</style>", src, re.S).group(1)
 BUSINESS = {
     "@type": "ProfessionalService", "@id": SITE + "/#business", "name": "OjO Marketing Group",
     "url": SITE + "/", "telephone": "+1-787-448-9030", "email": "info@ojomg.com",
-    "address": {"@type": "PostalAddress", "addressLocality": "Winter Park", "addressRegion": "FL", "addressCountry": "US"},
+    "address": {"@type": "PostalAddress", "addressLocality": "San Juan", "addressRegion": "PR", "addressCountry": "US"},
 }
 CITIES = ["San Juan", "Bayamón", "Guaynabo", "Carolina", "Caguas", "Ponce", "Mayagüez"]
 AREA = [{"@type": "AdministrativeArea", "name": "Puerto Rico"}] + [{"@type": "City", "name": c} for c in CITIES]
