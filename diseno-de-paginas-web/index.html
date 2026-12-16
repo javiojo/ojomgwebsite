@@ -901,6 +901,8 @@
     .lang-toggle .on { font-weight: 900; font-size: 0.75rem; letter-spacing: 0.08em; background: var(--yellow); color: var(--ink); padding: 0.4rem 0.7rem; }
     .card-link { text-decoration: none; }
     .card-link:hover, .card-link:focus-visible { color: var(--yellow); text-decoration: underline; }
+    .nav-float a[aria-current="page"] { color: var(--yellow); border-bottom-color: var(--yellow); }
+    @media (max-width: 480px) { .nav-float { gap: 0.25rem 0.6rem; font-size: 0.78rem; } }
 </style>
 </head>
 <body>
@@ -908,6 +910,7 @@
   <nav class="nav-float" aria-label="Principal">
     <a href="/">Inicio</a>
     <a href="/#services">Servicios</a>
+    <a href="/portafolio/">Portafolio</a>
     <a href="#contacto">Contacto</a>
     <div class="lang-toggle" role="group" aria-label="Idioma">
       <a href="/en/" hreflang="en" lang="en">EN</a>

@@ -187,6 +187,7 @@ def nav():
   <nav class="nav-float" aria-label="Principal">
     <a href="/">Inicio</a>
     <a href="/#services">Servicios</a>
+    <a href="/portafolio/">Portafolio</a>
     <a href="#contacto">Contacto</a>
     <div class="lang-toggle" role="group" aria-label="Idioma">
       <a href="/en/" hreflang="en" lang="en">EN</a>
@@ -336,6 +337,8 @@ def english_home():
     s = s.replace('aria-pressed="false" data-lang="en"', 'aria-pressed="true" data-lang="en"', 1)
     s = s.replace('aria-pressed="true" data-lang="es"', 'aria-pressed="false" data-lang="es"', 1)
     s = s.replace('aria-label="Principal"', 'aria-label="Main"', 1).replace('aria-label="Idioma"', 'aria-label="Language"', 1)
+    s = s.replace('<a href="/" aria-current="page" data-i18n="navHome">', '<a href="/en/" aria-current="page" data-i18n="navHome">', 1)
+    s = s.replace('<a href="/portafolio/" data-i18n="navPortfolio">', '<a href="/en/portfolio/" data-i18n="navPortfolio">', 1)
     s = re.sub(r'(src|href|srcset)="assets/', r'\1="/assets/', s)
     s = re.sub(r'(\d+w, )assets/', r'\1/assets/', s)
     s = s.replace('href="assets/', 'href="/assets/')
@@ -343,13 +346,15 @@ def english_home():
 
 
 def sitemap():
-    urls = [("/", None), ("/en/", None)] + [(f"/{x['slug']}/", None) for x in SERVICES]
+    urls = [("/", None), ("/en/", None)] + [(f"/{x['slug']}/", None) for x in SERVICES] + [("/portafolio/", None), ("/en/portfolio/", None)]
     alt = ('\n    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/"/>'
            '\n    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/"/>'
            '\n    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/"/>')
     items = []
     for u, _ in urls:
         extra = alt if u in ("/", "/en/") else ""
+        if u in ("/portafolio/", "/en/portfolio/"):
+            extra = alt.replace('href="https://ojomg.com/"', 'href="https://ojomg.com/portafolio/"').replace('href="https://ojomg.com/en/"', 'href="https://ojomg.com/en/portfolio/"')
         items.append(f"  <url>\n    <loc>{SITE}{u}</loc>\n    <lastmod>{LASTMOD}</lastmod>{extra}\n  </url>")
     return ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
             'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + "\n".join(items) + "\n</urlset>\n")

@@ -963,13 +963,17 @@
       .zap-icon, .marquee-track, .pop-dot { animation: none !important; }
     }
   .banner{padding:1.5rem 0}.banner img{display:block;width:100%;height:auto;border:3px solid #111;border-radius:14px}
+    .nav-float a[aria-current="page"] { color: var(--yellow); border-bottom-color: var(--yellow); }
+    @media (max-width: 480px) { .nav-float { gap: 0.25rem 0.6rem; font-size: 0.78rem; } }
 </style>
 </head>
 <body>
   <a class="skip" href="#services" data-i18n="skip">Saltar a servicios</a>
 
   <nav class="nav-float" aria-label="Principal">
+    <a href="/" aria-current="page" data-i18n="navHome">Inicio</a>
     <a href="#services" data-i18n="navServices">Servicios</a>
+    <a href="/portafolio/" data-i18n="navPortfolio">Portafolio</a>
     <a href="#about" data-i18n="navAbout">Nosotros</a>
     <a href="#contact" data-i18n="navContact">Contacto</a>
     <div class="lang-toggle" role="group" aria-label="Idioma">
@@ -1218,7 +1222,9 @@
       en: {
         heroH1: "Digital marketing agency in Puerto Rico",
         skip: "Skip to services",
+        navHome: "Home",
         navServices: "Services",
+        navPortfolio: "Portfolio",
         navAbout: "About",
         navContact: "Contact",
         heroSlogan: "Creating Impressive Concepts;<br>Always Getting&nbsp;Results.",
@@ -1292,7 +1298,9 @@
       es: {
         heroH1: "Agencia de marketing digital en Puerto Rico",
         skip: "Saltar a servicios",
+        navHome: "Inicio",
         navServices: "Servicios",
+        navPortfolio: "Portafolio",
         navAbout: "Nosotros",
         navContact: "Contacto",
         heroSlogan: "Creamos Conceptos Impresionantes;<br>Siempre Logrando&nbsp;Resultados.",
