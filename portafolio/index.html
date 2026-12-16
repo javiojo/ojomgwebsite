@@ -841,6 +841,16 @@
     .pf-empty p { font-weight: 700; line-height: 1.6; color: rgba(255,255,255,0.85); max-width: 52ch; margin: 0 auto; }
     .pf-grid { list-style: none; padding: 0; }
     .pf-item img { border: 3px solid var(--ink); border-radius: 10px; margin-bottom: 0.9rem; }
+    .pf-item img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; }
+    .pf-shot { display: block; }
+    .pf-item .pf-desc { margin-bottom: 1rem; }
+    .pf-visit {
+      display: inline-block; font-weight: 900; font-size: 0.95rem; letter-spacing: 0.04em;
+      color: var(--ink); background: var(--yellow); border: 3px solid var(--ink); border-radius: 999px;
+      padding: 0.4rem 1rem; text-decoration: none; box-shadow: 3px 3px 0 var(--ink);
+    }
+    .pf-visit:hover, .pf-visit:focus-visible { transform: translate(-2px,-2px); box-shadow: 5px 5px 0 var(--ink); }
+    .pf-visit .ext { font-size: 0.85em; }
     .pf-cat { font-size: 0.75rem; font-weight: 900; letter-spacing: 0.15em; text-transform: uppercase; color: var(--cyan); margin-bottom: 0.4rem; }
     [hidden] { display: none !important; }
     @media (max-width: 480px) {
@@ -892,7 +902,7 @@
         -->
         <div class="pf-filters" role="group" aria-label="Filtrar por categoría">
         <button type="button" data-filter="all" aria-pressed="true" aria-controls="pf-grid">Todos</button>
-        <button type="button" data-filter="diseno-web" aria-pressed="false" aria-controls="pf-grid">Diseño Web</button>
+        <button type="button" data-filter="diseno-web" aria-pressed="false" aria-controls="pf-grid">Web Design</button>
         <button type="button" data-filter="seo" aria-pressed="false" aria-controls="pf-grid">SEO</button>
         <button type="button" data-filter="google-ads" aria-pressed="false" aria-controls="pf-grid">Google Ads</button>
         <button type="button" data-filter="ai-automatizacion" aria-pressed="false" aria-controls="pf-grid">AI y Automatización</button>
@@ -900,7 +910,24 @@
         <button type="button" data-filter="rotulacion" aria-pressed="false" aria-controls="pf-grid">Rotulación</button>
         </div>
         <ul class="grid pf-grid" id="pf-grid">
-
+          <li class="card pf-item" data-cat="diseno-web">
+            <a class="pf-shot" href="https://clasificadosgratispr.com/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+              <img src="/assets/portfolio/clasificadosgratispr-desktop.webp" width="1200" height="750" alt="Página de inicio de ClasificadosGratisPR en computadora" loading="lazy" decoding="async">
+            </a>
+            <p class="pf-cat">Web Design</p>
+            <h3>ClasificadosGratisPR</h3>
+            <p class="pf-desc">Sitio de clasificados gratis para Puerto Rico, donde las personas pueden comprar, vender y alquilar carros, casas, empleos y servicios. Tiene categorías claras, búsqueda por pueblo y un botón para publicar anuncios, para que sea fácil encontrar y publicar.</p>
+            <a class="pf-visit" href="https://clasificadosgratispr.com/" target="_blank" rel="noopener noreferrer">Ver sitio <span class="ext" aria-hidden="true">&#8599;</span><span class="skip"> (se abre en una pestaña nueva)</span></a>
+          </li>
+          <li class="card pf-item" data-cat="diseno-web">
+            <a class="pf-shot" href="https://ebanisteriavicente.com/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+              <img src="/assets/portfolio/ebanisteria-vicente-desktop.webp" width="1200" height="750" alt="Página de inicio de Ebanistería Vicente en computadora" loading="lazy" decoding="async">
+            </a>
+            <p class="pf-cat">Web Design</p>
+            <h3>Ebanistería Vicente</h3>
+            <p class="pf-desc">Sitio web para Ebanistería Vicente, un negocio de ebanistería y remodelación de interiores en San Juan que hace gabinetes de cocina a la medida, closets y baños. Presenta su galería de trabajos y facilita pedir una cotización en línea o llamar.</p>
+            <a class="pf-visit" href="https://ebanisteriavicente.com/" target="_blank" rel="noopener noreferrer">Ver sitio <span class="ext" aria-hidden="true">&#8599;</span><span class="skip"> (se abre en una pestaña nueva)</span></a>
+          </li>
         </ul>
         <div class="pf-empty" id="pf-empty">
           <h2 id="pf-empty-title">Próximamente</h2>
@@ -935,7 +962,7 @@
 
   <script>
   (function () {
-    var names = {"all": "Todos", "diseno-web": "Diseño Web", "seo": "SEO", "google-ads": "Google Ads", "ai-automatizacion": "AI y Automatización", "impresos": "Impresos", "rotulacion": "Rotulación"};
+    var names = {"all": "Todos", "diseno-web": "Web Design", "seo": "SEO", "google-ads": "Google Ads", "ai-automatizacion": "AI y Automatización", "impresos": "Impresos", "rotulacion": "Rotulación"};
     var buttons = Array.prototype.slice.call(document.querySelectorAll(".pf-filters button"));
     var items = Array.prototype.slice.call(document.querySelectorAll("#pf-grid .pf-item"));
     var empty = document.getElementById("pf-empty");

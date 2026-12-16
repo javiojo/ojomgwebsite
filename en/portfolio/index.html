@@ -841,6 +841,16 @@
     .pf-empty p { font-weight: 700; line-height: 1.6; color: rgba(255,255,255,0.85); max-width: 52ch; margin: 0 auto; }
     .pf-grid { list-style: none; padding: 0; }
     .pf-item img { border: 3px solid var(--ink); border-radius: 10px; margin-bottom: 0.9rem; }
+    .pf-item img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; }
+    .pf-shot { display: block; }
+    .pf-item .pf-desc { margin-bottom: 1rem; }
+    .pf-visit {
+      display: inline-block; font-weight: 900; font-size: 0.95rem; letter-spacing: 0.04em;
+      color: var(--ink); background: var(--yellow); border: 3px solid var(--ink); border-radius: 999px;
+      padding: 0.4rem 1rem; text-decoration: none; box-shadow: 3px 3px 0 var(--ink);
+    }
+    .pf-visit:hover, .pf-visit:focus-visible { transform: translate(-2px,-2px); box-shadow: 5px 5px 0 var(--ink); }
+    .pf-visit .ext { font-size: 0.85em; }
     .pf-cat { font-size: 0.75rem; font-weight: 900; letter-spacing: 0.15em; text-transform: uppercase; color: var(--cyan); margin-bottom: 0.4rem; }
     [hidden] { display: none !important; }
     @media (max-width: 480px) {
@@ -900,7 +910,24 @@
         <button type="button" data-filter="rotulacion" aria-pressed="false" aria-controls="pf-grid">Signage</button>
         </div>
         <ul class="grid pf-grid" id="pf-grid">
-
+          <li class="card pf-item" data-cat="diseno-web">
+            <a class="pf-shot" href="https://clasificadosgratispr.com/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+              <img src="/assets/portfolio/clasificadosgratispr-desktop.webp" width="1200" height="750" alt="ClasificadosGratisPR home page on desktop" loading="lazy" decoding="async">
+            </a>
+            <p class="pf-cat">Web Design</p>
+            <h3>ClasificadosGratisPR</h3>
+            <p class="pf-desc">A free classifieds site for Puerto Rico where people can buy, sell and rent cars, homes, jobs and services. It has clear categories, search by town and a button to post ads, making listings easy to find and publish.</p>
+            <a class="pf-visit" href="https://clasificadosgratispr.com/" target="_blank" rel="noopener noreferrer">Visit site <span class="ext" aria-hidden="true">&#8599;</span><span class="skip"> (opens in a new tab)</span></a>
+          </li>
+          <li class="card pf-item" data-cat="diseno-web">
+            <a class="pf-shot" href="https://ebanisteriavicente.com/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+              <img src="/assets/portfolio/ebanisteria-vicente-desktop.webp" width="1200" height="750" alt="Ebanistería Vicente home page on desktop" loading="lazy" decoding="async">
+            </a>
+            <p class="pf-cat">Web Design</p>
+            <h3>Ebanistería Vicente</h3>
+            <p class="pf-desc">Website for Ebanistería Vicente, a cabinetry and interior remodeling business in San Juan that builds custom kitchen cabinets, closets and bathrooms. It showcases their gallery of work and makes it easy to request an online quote or call.</p>
+            <a class="pf-visit" href="https://ebanisteriavicente.com/" target="_blank" rel="noopener noreferrer">Visit site <span class="ext" aria-hidden="true">&#8599;</span><span class="skip"> (opens in a new tab)</span></a>
+          </li>
         </ul>
         <div class="pf-empty" id="pf-empty">
           <h2 id="pf-empty-title">Coming soon</h2>
