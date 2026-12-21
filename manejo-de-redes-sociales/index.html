@@ -21,10 +21,9 @@
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://ojomg.com/assets/og-image.jpg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Permanent+Marker&family=Nunito:wght@700;900&display=swap" rel="stylesheet" media="print" onload="this.media='all'"/>
-  <noscript><link href="https://fonts.googleapis.com/css2?family=Bangers&family=Permanent+Marker&family=Nunito:wght@700;900&display=swap" rel="stylesheet"/></noscript>
+  <link rel="preload" href="/assets/fonts/nunito-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/bangers-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/permanent-marker-latin.woff2" as="font" type="font/woff2" crossorigin>
   <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -137,6 +136,38 @@
       "@type": "Answer",
       "text": "Sí. Somos bilingües y podemos publicar en español, inglés o ambos."
      }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Tengo que enviar fotos todos los meses?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ayuda mucho tener fotos o videos reales del negocio. Si no hay material nuevo, lo planificamos: sesión corta, piezas gráficas o reels con lo que ya existe."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Ustedes contestan los mensajes de clientes?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Se puede incluir. Definimos qué respuestas son de rutina y cuáles le pasamos a usted, sobre todo precios, citas o quejas."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Las redes sustituyen mi página web?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Las redes generan atención; la página confirma servicios, ubicación y formas de contacto, y es la base del SEO."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cómo miden si el manejo está funcionando?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Miramos alcance útil, mensajes, clics al sitio o a WhatsApp, y la calidad de las conversaciones. No nos quedamos solo en likes."
+     }
     }
    ]
   }
@@ -144,6 +175,72 @@
 }
   </script>
   <style>
+    /* Self-hosted brand fonts: latin + latin-ext, metric-matched fallbacks to limit CLS */
+    @font-face {
+      font-family: 'Nunito';
+      font-style: normal;
+      font-weight: 200 1000;
+      font-display: swap;
+      src: url('/assets/fonts/nunito-latin.woff2') format('woff2');
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+    @font-face {
+      font-family: 'Nunito';
+      font-style: normal;
+      font-weight: 200 1000;
+      font-display: swap;
+      src: url('/assets/fonts/nunito-latin-ext.woff2') format('woff2');
+      unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+    }
+    @font-face {
+      font-family: 'Bangers';
+      font-style: normal;
+      font-weight: 400;
+      font-display: swap;
+      src: url('/assets/fonts/bangers-latin.woff2') format('woff2');
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+    @font-face {
+      font-family: 'Bangers';
+      font-style: normal;
+      font-weight: 400;
+      font-display: swap;
+      src: url('/assets/fonts/bangers-latin-ext.woff2') format('woff2');
+      unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+    }
+    @font-face {
+      font-family: 'Permanent Marker';
+      font-style: normal;
+      font-weight: 400;
+      font-display: swap;
+      src: url('/assets/fonts/permanent-marker-latin.woff2') format('woff2');
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+    @font-face {
+      font-family: 'Nunito Fallback';
+      src: local('Arial'), local('Helvetica Neue'), local('Liberation Sans'), local('Arimo');
+      size-adjust: 91.37%;
+      ascent-override: 110.65%;
+      descent-override: 38.63%;
+      line-gap-override: 0%;
+    }
+    @font-face {
+      font-family: 'Bangers Fallback';
+      src: local('Arial'), local('Helvetica Neue'), local('Liberation Sans'), local('Arimo');
+      size-adjust: 61.66%;
+      ascent-override: 143.20%;
+      descent-override: 29.35%;
+      line-gap-override: 0%;
+    }
+    @font-face {
+      font-family: 'Permanent Marker Fallback';
+      src: local('Arial'), local('Helvetica Neue'), local('Liberation Sans'), local('Arimo');
+      size-adjust: 100.70%;
+      ascent-override: 110.14%;
+      descent-override: 31.52%;
+      line-gap-override: 3.01%;
+    }
+
     :root {
       --yellow:  #FFE000;
       --cyan:    #00D4FF;
@@ -167,7 +264,7 @@
       width: 100%;
       min-height: 100vh;
       background: var(--dark);
-      font-family: 'Nunito', sans-serif;
+      font-family: 'Nunito', 'Nunito Fallback', sans-serif;
       color: var(--white);
       overflow-x: hidden;
       cursor: crosshair;
@@ -258,7 +355,7 @@
       margin-left: 0.25rem;
     }
     .lang-toggle button {
-      font-family: 'Nunito', sans-serif;
+      font-family: 'Nunito', 'Nunito Fallback', sans-serif;
       font-weight: 900;
       font-size: 0.75rem;
       letter-spacing: 0.08em;
@@ -417,7 +514,7 @@
       animation: slide-up 0.6s 0.4s both;
     }
     .hero .hero-slogan {
-      font-family: 'Permanent Marker', cursive;
+      font-family: 'Permanent Marker', 'Permanent Marker Fallback', cursive;
       font-size: clamp(1.5rem, 4.4vw, 2.35rem);
       color: var(--yellow);
       line-height: 1.22;
@@ -489,7 +586,7 @@
     }
     #services .eyebrow { margin-bottom: 1.5rem; }
     .section-title {
-      font-family: 'Bangers', cursive;
+      font-family: 'Bangers', 'Bangers Fallback', Impact, sans-serif;
       font-size: clamp(32px, 6vw, 52px);
       letter-spacing: 1.5px;
       line-height: 1.05;
@@ -549,7 +646,7 @@
       margin-bottom: 0.7rem;
     }
     .feature h3 {
-      font-family: 'Bangers', cursive;
+      font-family: 'Bangers', 'Bangers Fallback', Impact, sans-serif;
       font-size: clamp(28px, 5vw, 44px);
       letter-spacing: 1px;
       line-height: 1.05;
@@ -588,7 +685,7 @@
       justify-self: start;
       background: var(--ink);
       color: var(--yellow);
-      font-family: 'Bangers', cursive;
+      font-family: 'Bangers', 'Bangers Fallback', Impact, sans-serif;
       font-size: 1.25rem;
       letter-spacing: 1.5px;
       text-decoration: none;
@@ -628,7 +725,7 @@
     .card:nth-child(3n+3) { border-top-color: var(--yellow); }
     .num {
       display: block;
-      font-family: 'Bangers', cursive;
+      font-family: 'Bangers', 'Bangers Fallback', Impact, sans-serif;
       font-size: 1.15rem;
       letter-spacing: 2px;
       color: var(--cyan);
@@ -762,7 +859,7 @@
     }
     .btn-send {
       justify-self: start;
-      font-family: 'Bangers', cursive;
+      font-family: 'Bangers', 'Bangers Fallback', Impact, sans-serif;
       font-size: 1.35rem;
       letter-spacing: 1.5px;
       background: var(--yellow);
@@ -813,7 +910,7 @@
     }
     @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
     .marquee-item {
-      font-family: 'Bangers', cursive;
+      font-family: 'Bangers', 'Bangers Fallback', Impact, sans-serif;
       font-size: 17px;
       letter-spacing: 2px;
       color: var(--white);
@@ -887,6 +984,8 @@
       .zap-icon, .marquee-track, .pop-dot { animation: none !important; }
     }
   .banner{padding:1.5rem 0}.banner img{display:block;width:100%;height:auto;border:3px solid #111;border-radius:14px}
+    .nav-float a[aria-current="page"] { color: var(--yellow); border-bottom-color: var(--yellow); }
+    @media (max-width: 480px) { .nav-float { gap: 0.25rem 0.6rem; font-size: 0.78rem; } }
 
     .svc-logo { display: inline-block; margin-bottom: 1.2rem; }
     .svc-logo img { width: 150px; height: auto; filter: drop-shadow(0 0 18px rgba(91,94,222,0.6)); }
@@ -895,14 +994,28 @@
     .crumbs a:hover { text-decoration: underline; }
     .svc-h1 { max-width: 22ch; }
     .svc-lead { font-size: 1.15rem; font-weight: 700; line-height: 1.55; color: rgba(255,255,255,0.88); max-width: 60ch; }
-    .svc-body p { font-size: 1.05rem; font-weight: 700; line-height: 1.65; color: rgba(255,255,255,0.85); max-width: 70ch; margin-bottom: 1rem; }
+    .svc-body p, .svc-body li { font-size: 1.05rem; font-weight: 700; line-height: 1.65; color: rgba(255,255,255,0.85); max-width: 70ch; }
+    .svc-body p { margin-bottom: 1rem; }
+    .svc-body a, .svc-related a, .svc-portfolio a { color: var(--cyan); font-weight: 900; text-decoration: underline; text-underline-offset: 0.15em; }
+    .svc-body a:hover, .svc-related a:hover, .svc-portfolio a:hover { color: var(--yellow); }
     .svc-cta { display: flex; flex-wrap: wrap; gap: 0.9rem 1.2rem; align-items: center; margin-top: 1.5rem; }
     .lang-toggle a { font-weight: 900; font-size: 0.75rem; letter-spacing: 0.08em; background: var(--panel); color: var(--white); padding: 0.4rem 0.7rem; text-decoration: none; border: 0; }
     .lang-toggle .on { font-weight: 900; font-size: 0.75rem; letter-spacing: 0.08em; background: var(--yellow); color: var(--ink); padding: 0.4rem 0.7rem; }
     .card-link { text-decoration: none; }
     .card-link:hover, .card-link:focus-visible { color: var(--yellow); text-decoration: underline; }
-    .nav-float a[aria-current="page"] { color: var(--yellow); border-bottom-color: var(--yellow); }
-    @media (max-width: 480px) { .nav-float { gap: 0.25rem 0.6rem; font-size: 0.78rem; } }
+    .svc-steps { list-style: none; display: grid; gap: 1rem; counter-reset: step; }
+    .svc-steps li { background: var(--panel); border: 4px solid var(--ink); border-radius: 14px; padding: 1.15rem 1.2rem 1.2rem; box-shadow: 5px 5px 0 var(--ink); }
+    .svc-steps h3 { font-size: 1.12rem; font-weight: 900; margin-bottom: 0.4rem; }
+    .svc-steps p { margin: 0; color: rgba(255,255,255,0.8); font-weight: 700; line-height: 1.55; }
+    .svc-industries { list-style: none; display: grid; gap: 0.7rem; grid-template-columns: 1fr; }
+    .svc-industries li { background: var(--panel); border: 3px solid var(--ink); border-radius: 10px; padding: 0.75rem 0.9rem; font-weight: 800; }
+    .svc-related, .svc-portfolio { margin-top: 1.4rem; }
+    .svc-portfolio a { font-size: 1.05rem; }
+    .svc-body .feature-list { margin-top: 0.4rem; }
+    .svc-body .feature-list li { color: var(--ink); }
+    @media (min-width: 640px) {
+      .svc-industries { grid-template-columns: repeat(2, 1fr); }
+    }
 </style>
 </head>
 <body>
@@ -935,8 +1048,27 @@
     <section aria-labelledby="sobre-h">
       <div class="wrap svc-body">
         <h2 class="section-title" id="sobre-h">Manejo de redes sociales para su negocio</h2>
-          <p>Publicar de vez en cuando no basta. Planificamos, diseñamos y publicamos contenido para su negocio con un calendario claro, en el tono de su marca y con el español que conecta con su público en Puerto Rico.</p>
-          <p>Combinamos el contenido orgánico con anuncios bien dirigidos y medimos qué funciona, para que cada mes sus redes trabajen mejor.</p>
+          <p>Publicar de vez en cuando no basta. Planificamos, diseñamos y publicamos contenido para su negocio con un calendario claro, en el tono de su marca y con el español que conecta con su público en Puerto Rico. Las redes no reemplazan una página web ni el SEO, pero sí son el lugar donde mucha gente confirma horarios, ve el trabajo reciente y decide si escribe o llama.</p>
+          <p>Combinamos el contenido orgánico con anuncios bien dirigidos y medimos qué funciona, para que cada mes sus redes trabajen mejor. Un post bonito que no dice el pueblo, el servicio o cómo contactarlo se queda en likes. Preferimos piezas que muestren el negocio real: el plato, el antes y después, el equipo, la oferta vigente y un llamado claro.</p>
+          <p>En la isla, Facebook e Instagram siguen siendo el día a día de muchos comercios, restaurantes y profesionales. LinkedIn, TikTok o YouTube entran cuando el tipo de negocio lo justifica, no porque haya que estar en todas partes. También cuidamos el idioma: hay marcas que deben hablar en español, otras en inglés, y otras en ambos sin sonar traducidas.</p>
+          <p>Usamos herramientas de AI para acelerar borradores, variaciones y recortes, y luego un humano revisa el tono, los datos y lo que no se debe publicar. La AI no sustituye conocer su negocio. Si un comentario pide precio, cita o una queja, el proceso de respuesta tiene que estar claro: qué contestamos nosotros y qué le pasamos a usted.</p>
+        <p class="svc-related">Las redes convierten mejor cuando el perfil enlaza a un sitio claro: vea <a href="/diseno-de-paginas-web/">diseño de páginas web</a>. El contenido también puede apoyar búsquedas locales; conozca el <a href="/seo-puerto-rico/">SEO en Puerto Rico</a>. Para automatizar respuestas repetidas, vea <a href="/inteligencia-artificial/">inteligencia artificial y automatización</a>. Ejemplos de trabajo en el <a href="/portafolio/">portafolio</a>.</p>
+        <p class="svc-portfolio"><a href="/portafolio/">Ver portafolio</a></p>
+      </div>
+    </section>
+
+    <section aria-labelledby="proceso-h">
+      <div class="wrap">
+        <p class="eyebrow">Cómo trabajamos</p>
+        <h2 class="section-title" id="proceso-h">El proceso, paso a paso</h2>
+        <ol class="svc-steps">
+          <li><h3>1. Diagnóstico de sus redes</h3><p>Revisamos perfiles, frecuencia, tono, fotos y qué preguntan sus clientes. Definimos metas realistas: mensajes, llamadas, visitas o reservas.</p></li>
+          <li><h3>2. Estrategia y calendario</h3><p>Armamos un calendario mensual con temas, formatos y fechas importantes para su negocio en Puerto Rico.</p></li>
+          <li><h3>3. Producción de contenido</h3><p>Diseñamos publicaciones, reels y videos cortos. Pedimos fotos o videos reales cuando hacen falta; no inventamos testimonios ni resultados.</p></li>
+          <li><h3>4. Publicación y comunidad</h3><p>Publicamos según el calendario. Si el plan incluye comunidad, respondemos comentarios y mensajes frecuentes o se los escalamos.</p></li>
+          <li><h3>5. Anuncios, si aplican</h3><p>Si hay presupuesto de pauta, armamos campañas con un objetivo concreto. La inversión de anuncios se paga a la plataforma; nosotros manejamos la campaña.</p></li>
+          <li><h3>6. Reporte y ajuste</h3><p>Cada mes revisamos qué piezas generaron conversación o clics, y ajustamos temas, horarios y formatos.</p></li>
+        </ol>
       </div>
     </section>
 
@@ -957,6 +1089,41 @@
           </ul>
           <a class="btn-ink" href="#contacto">Hablemos de su proyecto</a>
         </article>
+      </div>
+    </section>
+
+    <section aria-labelledby="entrega-h">
+      <div class="wrap svc-body">
+        <p class="eyebrow">Entregables</p>
+        <h2 class="section-title" id="entrega-h">Lo que recibe su negocio</h2>
+        <ul class="feature-list">
+            <li>Estrategia y calendario de contenido mensual</li>
+            <li>Diseño de publicaciones, reels y videos cortos</li>
+            <li>Redacción en español, inglés o ambos</li>
+            <li>Guía breve de tono y respuestas frecuentes</li>
+            <li>Anuncios en redes con presupuesto controlado, si los contrata</li>
+            <li>Respuesta a comentarios y mensajes, cuando se incluye</li>
+            <li>Reporte mensual de resultados</li>
+            <li>Coordinación con su página web, SEO e impresos</li>
+        </ul>
+      </div>
+    </section>
+
+    <section aria-labelledby="industrias-h">
+      <div class="wrap">
+        <p class="eyebrow">Puerto Rico</p>
+        <h2 class="section-title" id="industrias-h">Industrias que atendemos</h2>
+        <p class="svc-lead" style="margin-bottom:1.2rem">Trabajamos con negocios en San Juan, Bayamón, Guaynabo, Carolina, Caguas, Ponce, Mayagüez y el resto de la isla. Estas son algunas de las industrias con las que más hablamos:</p>
+        <ul class="svc-industries">
+          <li>Restaurantes, cafés y panaderías</li>
+          <li>Salones, barberías y estudios</li>
+          <li>Clínicas y profesionales</li>
+          <li>Tiendas y marcas locales</li>
+          <li>Contratistas que muestran trabajos</li>
+          <li>Eventos y hospitalidad</li>
+          <li>Bienes raíces</li>
+          <li>Negocios familiares que atienden por mensaje</li>
+        </ul>
       </div>
     </section>
 
@@ -981,6 +1148,10 @@
           <li class="card"><h3>¿Cuántas publicaciones incluye el manejo?</h3><p>Depende del plan. Definimos la frecuencia según sus metas y presupuesto.</p></li>
           <li class="card"><h3>¿El presupuesto de anuncios está incluido?</h3><p>No. La inversión en anuncios se paga directamente a cada plataforma; nosotros manejamos las campañas.</p></li>
           <li class="card"><h3>¿Pueden crear el contenido en inglés?</h3><p>Sí. Somos bilingües y podemos publicar en español, inglés o ambos.</p></li>
+          <li class="card"><h3>¿Tengo que enviar fotos todos los meses?</h3><p>Ayuda mucho tener fotos o videos reales del negocio. Si no hay material nuevo, lo planificamos: sesión corta, piezas gráficas o reels con lo que ya existe.</p></li>
+          <li class="card"><h3>¿Ustedes contestan los mensajes de clientes?</h3><p>Se puede incluir. Definimos qué respuestas son de rutina y cuáles le pasamos a usted, sobre todo precios, citas o quejas.</p></li>
+          <li class="card"><h3>¿Las redes sustituyen mi página web?</h3><p>No. Las redes generan atención; la página confirma servicios, ubicación y formas de contacto, y es la base del SEO.</p></li>
+          <li class="card"><h3>¿Cómo miden si el manejo está funcionando?</h3><p>Miramos alcance útil, mensajes, clics al sitio o a WhatsApp, y la calidad de las conversaciones. No nos quedamos solo en likes.</p></li>
         </ul>
       </div>
     </section>
@@ -995,6 +1166,7 @@
           <li class="card"><h3><a class="card-link" href="/google-workspace/">Correo de Google Workspace <span aria-hidden="true">&rarr;</span></a></h3></li>
           <li class="card"><h3><a class="card-link" href="/inteligencia-artificial/">Inteligencia artificial y automatización <span aria-hidden="true">&rarr;</span></a></h3></li>
         </ul>
+        <p class="svc-portfolio"><a href="/portafolio/">Ver portafolio</a></p>
       </div>
     </section>
 
