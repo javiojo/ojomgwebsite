@@ -931,17 +931,48 @@
       .pf-filters button { font-size: 0.82rem; padding: 0.45rem 0.8rem; }
     }
 </style>
+  <link rel="stylesheet" href="/assets/ojo-chrome.css">
 </head>
 <body>
   <a class="skip" href="#contenido">Skip to content</a>
   <nav class="nav-float" aria-label="Main">
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">Menu</button>
+    <div class="nav-menu" id="nav-menu">
     <a href="/en/">Home</a>
-    <a href="/en/#services">Services</a>
+    <div class="nav-drop">
+      <a class="nav-drop-link" href="/en/ai-automation/">AI &amp; Automation</a>
+      <button class="nav-drop-btn" type="button" aria-expanded="false" aria-controls="nav-ai" aria-label="AI and Automation menu"><span class="nav-drop-caret" aria-hidden="true"></span></button>
+      <ul class="nav-drop-menu" id="nav-ai">
+        <li><a href="/en/ai-automation/">Overview</a></li>
+        <li><a href="/en/ai-automation/ai-receptionist/">AI Receptionist</a></li>
+        <li><a href="/en/ai-automation/ai-voice-agents/">AI Voice Agents</a></li>
+        <li><a href="/en/ai-automation/ai-website-assistants/">AI Website Assistants</a></li>
+        <li><a href="/en/ai-automation/ai-sales-automation/">AI Sales Automation</a></li>
+        <li><a href="/en/ai-automation/workflow-automation/">Workflow Automation</a></li>
+        <li><a href="/en/ai-automation/ai-marketing-automation/">AI Marketing Automation</a></li>
+        <li><a href="/en/ai-automation/ai-business-intelligence/">AI Business Intelligence</a></li>
+        <li><a href="/en/ai-automation/ai-consulting-integration/">AI Consulting &amp; Integration</a></li>
+      </ul>
+    </div>
+    <div class="nav-drop">
+      <a class="nav-drop-link" href="/en/#services">Services</a>
+      <button class="nav-drop-btn" type="button" aria-expanded="false" aria-controls="nav-services" aria-label="Services menu"><span class="nav-drop-caret" aria-hidden="true"></span></button>
+      <ul class="nav-drop-menu" id="nav-services">
+        <li><a href="/en/web-design/">Web Design</a></li>
+        <li><a href="/en/seo/">SEO</a></li>
+        <li><a href="/en/social-media/">Social Media</a></li>
+        <li><a href="/en/printing-and-signs/">Printing &amp; Signs</a></li>
+        <li><a href="/en/google-workspace/">Google Workspace</a></li>
+      </ul>
+    </div>
+    <a href="/en/industries/">Industries</a>
+    <a href="/en/ai-resources/">AI Resources</a>
     <a href="/en/portfolio/" aria-current="page">Portfolio</a>
-    <a href="#contacto">Contact</a>
+    <a href="/en/#contact">Contact</a>
     <div class="lang-toggle" role="group" aria-label="Language">
       <span class="on" aria-current="true">EN</span>
       <a href="/portafolio/" hreflang="es" lang="es">ES</a>
+    </div>
     </div>
   </nav>
 
@@ -1048,7 +1079,9 @@
   </main>
 
   <footer class="page-footer">
-    <p>&copy; 2026 OjO Marketing Group &middot; Serving businesses across Puerto Rico</p>
+    <p class="footer-links"><a href="/en/ai-automation/">AI &amp; Automation</a> · <a href="/en/industries/">Industries</a> · <a href="/en/ai-resources/">AI Resources</a> · <a href="/en/portfolio/">Portfolio</a> · <a href="/en/ai-automation/#assessment">Free AI Assessment</a> · <a href="/en/privacy/">Privacy</a></p>
+    <p>&copy; 2026 OjO Marketing Group, Inc. · San Juan, Puerto Rico · <a href="mailto:info@ojomg.com">info@ojomg.com</a> · <a href="tel:+17874489030">787-448-9030</a></p>
+    <p class="footer-area">We serve businesses across Puerto Rico: San Juan, Bayamón, Guaynabo, Carolina, Caguas, Ponce, Mayagüez and the rest of the island, in person, by phone or video call.</p>
   </footer>
 
   <script>
@@ -1079,5 +1112,8 @@
     apply(location.hash.slice(1) || "all", false);
   })();
   </script>
+  <elevenlabs-convai agent-id="agent_2201magfmfhmem0vd2ae8s1x72q0" override-language="en" data-ojo-float="1"></elevenlabs-convai>
+  <script src="/assets/ojo-nav.js" defer></script>
+  <script src="/assets/ojo-ai-widget.js" defer></script>
 </body>
 </html>
