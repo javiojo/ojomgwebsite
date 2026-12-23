@@ -634,9 +634,12 @@ def industries_hub(path):
     es = lang_of(path) == "es"
     home = "/" if es else "/en/"
     more_label = "Conocer más" if es else "Learn more"
+    jumps = []
     sections = []
     for cat in HUB_CATEGORIES:
         heading = cat["es"] if es else cat["en"]
+        cid = cat["id_es"] if es else cat["id_en"]
+        jumps.append(f'<a href="#{cid}">{e(heading)}</a>')
         cards = []
         for es_href, en_href, es_name, en_name, es_blurb, en_blurb in cat["items"]:
             href = es_href if es else en_href
@@ -646,8 +649,13 @@ def industries_hub(path):
                 f'<li class="aia-card">{CHECK}<h3><a href="{href}">{e(name)}</a></h3><p>{e(blurb)}</p><a class="aia-more" href="{href}">{more_label} →</a></li>'
             )
         sections.append(
-            f'<section class="page-section"><div class="wrap"><p class="eyebrow">{"Industrias" if es else "Industries"}</p><h2>{e(heading)}</h2><ul class="aia-grid aia-grid--2">{"".join(cards)}</ul></div></section>'
+            f'<section class="page-section" id="{cid}"><div class="wrap"><p class="eyebrow">{"Industrias" if es else "Industries"}</p><h2>{e(heading)}</h2><ul class="aia-grid aia-grid--2">{"".join(cards)}</ul></div></section>'
         )
+    jump_nav = (
+        f'<section class="page-section" id="categorias"><div class="wrap"><p class="eyebrow">{"Categorías" if es else "Categories"}</p>'
+        f'<nav class="hub-jump" aria-label="{"Categorías de industrias" if es else "Industry categories"}">{"".join(jumps)}</nav></div></section>'
+    )
+    sections.insert(0, jump_nav)
     more_items = "".join(f"<li>{e(es_name if es else en_name)}</li>" for es_name, en_name in MORE_TRADES)
     assess = "/inteligencia-artificial/#assessment" if es else "/en/ai-automation/#assessment"
     more_heading = "Más Oficios que Atendemos" if es else "More Trades We Serve"
@@ -657,21 +665,21 @@ def industries_hub(path):
         else "We also help these trades and service contractors in Puerto Rico. If your business does not have its own page yet, request a free AI Business Assessment and we will recommend next steps."
     )
     more_cta = "Pida su evaluación de AI gratis" if es else "Get Your Free AI Business Assessment"
-    extra_note = "¿No ve su industria? También ayudamos a oficinas de salud, bienes raíces, seguros, servicios profesionales, comercio y administración de propiedades." if es else "Don’t see your industry? We also help healthcare offices, real estate, insurance, professional services, retail and property management."
+    extra_note = "¿No ve su industria? Pida una evaluación de AI gratis y le recomendamos próximos pasos." if es else "Don’t see your industry? Request a free AI Business Assessment and we will recommend next steps."
     sections.append(
         f'<section class="page-section" id="mas-oficios"><div class="wrap"><p class="eyebrow">{"Oficios" if es else "Trades"}</p><h2>{e(more_heading)}</h2><p class="aia-intro">{e(more_lead)}</p><ul class="feature-list">{more_items}</ul><p class="aia-intro">{e(extra_note)}</p><p class="svc-cta"><a class="btn-ink" href="{assess}">{more_cta}</a></p></div></section>'
     )
     title = "AI por Industria en Puerto Rico | OjO Marketing Group" if es else "AI Automation by Industry in Puerto Rico | OjO Marketing Group"
     desc = (
-        "AI y automatización para oficios y contratistas en Puerto Rico: plomería, HVAC, electricistas, techos, jardinería, soldadura y más."
+        "AI y automatización por industria en Puerto Rico: oficios, salud, servicios profesionales, automotriz, hospitalidad y más."
         if es
-        else "AI automation for trades and contractors in Puerto Rico: plumbing, HVAC, electrical, roofing, landscaping, welding and more."
+        else "AI automation by industry in Puerto Rico: home services, health, professional services, automotive, hospitality and more."
     )
     h1 = "AI y automatización por industria en Puerto Rico" if es else "AI Automation by Industry in Puerto Rico"
     lead = (
-        "Soluciones prácticas para oficios del hogar, servicios exteriores, talleres especializados y concesionarios, desde la primera llamada hasta el seguimiento. Para negocios en San Juan, Bayamón, Guaynabo, Carolina, Caguas, Ponce, Mayagüez y toda la isla."
+        "Soluciones prácticas para oficios del hogar, propiedad y limpieza, servicios profesionales, salud, automotriz y hospitalidad, desde la primera llamada hasta el seguimiento. Para negocios en San Juan, Bayamón, Guaynabo, Carolina, Caguas, Ponce, Mayagüez y toda la isla."
         if es
-        else "Practical AI solutions for home trades, exterior services, specialty shops and auto dealers, from the first call to the follow-up. For businesses in San Juan, Bayamón, Guaynabo, Carolina, Caguas, Ponce, Mayagüez and across the island."
+        else "Practical AI solutions for home services, property and cleaning, professional services, health, automotive and hospitality, from the first call to the follow-up. For businesses in San Juan, Bayamón, Guaynabo, Carolina, Caguas, Ponce, Mayagüez and across the island."
     )
     crumb = [(home, "Inicio" if es else "Home"), (None, "Industrias" if es else "Industries")]
     body = hero(path, "Industrias" if es else "Industries", h1, lead, crumb, assess) + f'<main id="contenido">{"".join(sections)}{cta_band(path)}</main>'
