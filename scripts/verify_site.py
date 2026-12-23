@@ -72,6 +72,20 @@ def scan_text_files():
                 if re.search(r"(?<![A-Za-zÁÉÍÓÚÜÑáéíóúüñ])IA(?![A-Za-zÁÉÍÓÚÜÑáéíóúüñ])", text):
                     # allow nothing
                     errors.append(f"standalone IA in {os.path.relpath(fp, ROOT)}")
+            rel = os.path.relpath(fp, ROOT)
+            if rel != os.path.join("scripts", "verify_site.py") and f.endswith((".html", ".py", ".xml", ".js")):
+                mainland = re.search(
+                    r"\b(chimney|chimenea|chimeneas|gutter|gutters|siding|furnace|furnaces|"
+                    r"calefacción|calefaccion|heating|snow|nieve|winterize|basement|sótano|sotano|"
+                    r"fireplace|fireplaces|boiler|boilers|freeze|freezes|frozen)\b|"
+                    r"ice dam",
+                    text,
+                    re.I,
+                )
+                if mainland:
+                    errors.append(
+                        f"mainland/cold-weather term '{mainland.group(0)}' in {rel}"
+                    )
 
 
 def main():
