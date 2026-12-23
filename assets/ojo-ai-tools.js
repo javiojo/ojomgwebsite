@@ -288,6 +288,7 @@
         var w = document.createElement("elevenlabs-convai");
         w.setAttribute("agent-id", id);
         w.setAttribute("override-language", lang);
+        w.setAttribute("disable-banner", "true");
         w.setAttribute("data-ojo-demo", "1");
         document.body.appendChild(w);
       }
