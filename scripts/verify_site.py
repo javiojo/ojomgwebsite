@@ -87,6 +87,8 @@ def main():
             errors.append(f"{rel}: missing floating widget agent id")
         if "ojo-ai-widget.js" not in html:
             errors.append(f"{rel}: missing ojo-ai-widget.js")
+        if "<elevenlabs-convai" in html and 'disable-banner="true"' not in html:
+            errors.append(f"{rel}: floating widget missing disable-banner")
         if 'hreflang="es"' not in html or 'hreflang="en"' not in html or 'hreflang="x-default"' not in html:
             errors.append(f"{rel}: missing hreflang")
         if 'rel="canonical"' not in html:
@@ -123,6 +125,18 @@ def main():
             errors.append(f"{rel}: hreflang en target missing {en}")
         if xd and urlparse(xd).path != urlparse(es).path:
             errors.append(f"{rel}: x-default should point to Spanish URL")
+
+    chrome = open(os.path.join(ROOT, "assets", "ojo-chrome.css"), encoding="utf-8").read()
+    if "5.75rem" in chrome:
+        errors.append("footer CSS still has extra widget padding-bottom")
+    if "max-width: 46rem" in chrome:
+        errors.append("footer-area still constrained to 46rem")
+    widget_js = open(os.path.join(ROOT, "assets", "ojo-ai-widget.js"), encoding="utf-8").read()
+    if 'disable-banner' not in widget_js:
+        errors.append("ojo-ai-widget.js missing disable-banner")
+    tools_js = open(os.path.join(ROOT, "assets", "ojo-ai-tools.js"), encoding="utf-8").read()
+    if 'disable-banner' not in tools_js:
+        errors.append("ojo-ai-tools.js demo widgets missing disable-banner")
 
     sitemap = open(os.path.join(ROOT, "sitemap.xml"), encoding="utf-8").read()
     if ("axi" + "om") in sitemap.lower():

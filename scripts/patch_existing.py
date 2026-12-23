@@ -74,7 +74,7 @@ def patch_file(path, filepath):
 
     html = re.sub(r'<footer class="page-footer">[\s\S]*?</footer>', footer_html(path).strip(), html, count=1)
 
-    widget = f'<elevenlabs-convai agent-id="{AGENT}" override-language="{lang}" data-ojo-float="1"></elevenlabs-convai>'
+    widget = f'<elevenlabs-convai agent-id="{AGENT}" override-language="{lang}" disable-banner="true" data-ojo-float="1"></elevenlabs-convai>'
     if AGENT not in html:
         html = html.replace("</body>", f"  {widget}\n  <script src=\"/assets/ojo-nav.js\" defer></script>\n  <script src=\"/assets/ojo-ai-widget.js\" defer></script>\n</body>", 1)
     else:

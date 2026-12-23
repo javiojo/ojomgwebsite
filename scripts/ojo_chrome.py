@@ -196,7 +196,7 @@ def footer_html(path):
 
 
 def scripts_html(extra=""):
-    return f'''  <elevenlabs-convai agent-id="{AGENT}" override-language="{{lang}}" data-ojo-float="1"></elevenlabs-convai>
+    return f'''  <elevenlabs-convai agent-id="{AGENT}" override-language="{{lang}}" disable-banner="true" data-ojo-float="1"></elevenlabs-convai>
   <script src="/assets/ojo-nav.js" defer></script>
   <script src="/assets/ojo-ai-widget.js" defer></script>
 {extra}</body>
