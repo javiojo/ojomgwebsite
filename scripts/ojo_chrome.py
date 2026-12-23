@@ -56,6 +56,17 @@ PAIRS = {
     "/industrias/handyman/": "/en/industries/handyman/",
     "/industrias/alarmas-y-seguridad/": "/en/industries/alarm-security/",
     "/industrias/pozos-septicos-e-irrigacion/": "/en/industries/septic-irrigation/",
+    "/industrias/servicios-legales/": "/en/industries/legal-services/",
+    "/industrias/finanzas-y-seguros/": "/en/industries/financial-insurance/",
+    "/industrias/bienes-raices/": "/en/industries/real-estate/",
+    "/industrias/odontologia-y-ortodoncia/": "/en/industries/dental/",
+    "/industrias/clinicas-medicas/": "/en/industries/medical-clinics/",
+    "/industrias/estetica-y-bienestar/": "/en/industries/aesthetics-wellness/",
+    "/industrias/talleres-y-detailing/": "/en/industries/auto-repair-detailing/",
+    "/industrias/mudanzas-y-gruas/": "/en/industries/moving-towing/",
+    "/industrias/limpieza-e-interiores/": "/en/industries/cleaning-interior/",
+    "/industrias/restaurantes-y-hospitalidad/": "/en/industries/food-beverage/",
+    "/industrias/eventos-y-entretenimiento/": "/en/industries/events-entertainment/",
     "/recursos-ai/": "/en/ai-resources/",
     "/recursos-ai/guia-automatizacion-ai-pequenos-negocios/": "/en/ai-resources/small-business-ai-automation-guide/",
     "/recursos-ai/guia-ai-receptionist/": "/en/ai-resources/ai-receptionist-guide/",
@@ -196,7 +207,7 @@ def footer_html(path):
 
 
 def scripts_html(extra=""):
-    return f'''  <elevenlabs-convai agent-id="{AGENT}" override-language="{{lang}}" disable-banner="true" data-ojo-float="1"></elevenlabs-convai>
+    return f'''  <elevenlabs-convai agent-id="{AGENT}" override-language="{{lang}}" data-ojo-float="1" disable-banner="true"></elevenlabs-convai>
   <script src="/assets/ojo-nav.js" defer></script>
   <script src="/assets/ojo-ai-widget.js" defer></script>
 {extra}</body>

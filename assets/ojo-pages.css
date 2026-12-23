@@ -852,6 +852,9 @@
     .aia-card p { margin: 0; color: rgba(255,255,255,0.8); font-weight: 700; line-height: 1.5; }
     .aia-more { display: inline-block; margin-top: 0.7rem; color: var(--cyan); font-weight: 900; text-decoration: none; }
     .aia-more:hover { color: var(--yellow); }
+    .hub-jump { display: flex; flex-wrap: wrap; gap: 0.65rem 1rem; }
+    .hub-jump a { color: var(--cyan); font-weight: 900; text-decoration: none; }
+    .hub-jump a:hover { color: var(--yellow); text-decoration: underline; }
     .aia-icon { color: var(--cyan); margin-bottom: 0.35rem; }
     .aia-problems { list-style: none; display: grid; gap: 0.9rem; }
     .aia-problems li { display: grid; grid-template-columns: auto 1fr; gap: 0.85rem; background: var(--panel); border: 3px solid var(--ink); border-radius: 12px; padding: 0.9rem 1rem; }
