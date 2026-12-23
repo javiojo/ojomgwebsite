@@ -358,9 +358,9 @@ EXTRA_CSS = """
     .crumbs { font-size: 0.85rem; font-weight: 700; color: rgba(255,255,255,0.65); margin-bottom: 0.9rem; }
     .crumbs a { color: var(--cyan); text-decoration: none; }
     .crumbs a:hover { text-decoration: underline; }
-    .svc-h1 { max-width: 22ch; }
-    .svc-lead { font-size: 1.15rem; font-weight: 700; line-height: 1.55; color: rgba(255,255,255,0.88); max-width: 60ch; }
-    .svc-body p, .svc-body li { font-size: 1.05rem; font-weight: 700; line-height: 1.65; color: rgba(255,255,255,0.85); max-width: 70ch; }
+    .svc-h1 { max-width: none; }
+    .svc-lead { font-size: 1.15rem; font-weight: 700; line-height: 1.55; color: rgba(255,255,255,0.88); max-width: none; }
+    .svc-body p, .svc-body li { font-size: 1.05rem; font-weight: 700; line-height: 1.65; color: rgba(255,255,255,0.85); max-width: none; }
     .svc-body p { margin-bottom: 1rem; }
     .svc-body a, .svc-related a, .svc-portfolio a { color: var(--cyan); font-weight: 900; text-decoration: underline; text-underline-offset: 0.15em; }
     .svc-body a:hover, .svc-related a:hover, .svc-portfolio a:hover { color: var(--yellow); }

@@ -154,3 +154,11 @@
   .nav-drop.is-open .nav-drop-menu { display: block; }
   .hero { padding-top: 8.5rem; }
 }
+
+/* Text width: full-width headings and intro text use the whole container instead of wrapping early.
+   Split layouts keep their limits: a contact box beside the form keeps its heading width. */
+h1,h2,.section-title,.svc-h1{max-width:none}
+.svc-lead,.svc-body p,.svc-body li,.svc-related,.svc-portfolio,.aia-intro,.pf-empty p{max-width:none}
+.wrap.narrow{width:min(100% - 2.5rem, 68rem)}
+.contact-box .section-title{max-width:none}
+.contact-grid .contact-box .section-title{max-width:16ch}
