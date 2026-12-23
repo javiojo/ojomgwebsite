@@ -6,6 +6,7 @@ from ojo_chrome import (
     AREA, BUSINESS, FORM, LASTMOD, PAIRS, ROOT, SITE, AI_SOLUTIONS,
     crumbs, e, footer_html, lang_of, page_shell, write_page,
 )
+from ojo_industries import HUB_CATEGORIES, MORE_TRADES, NEW_INDUSTRIES
 
 CHECK = '<svg class="aia-icon" viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16 9.8"/></svg>'
 
@@ -274,9 +275,14 @@ def hub_page(path):
         ("/industrias/concesionarios-de-autos/" if es else "/en/industries/auto-dealers/", "Concesionarios de autos" if es else "Auto Dealers", "Responda leads de internet más rápido, conteste preguntas de inventario y agende más citas." if es else "Respond to internet leads faster, answer inventory questions and set more showroom appointments."),
         ("/industrias/plomeria/" if es else "/en/industries/plumbing/", "Plomería" if es else "Plumbing", "Conteste cada llamada de servicio, enrute emergencias y dé seguimiento a estimados." if es else "Answer every service call, route emergencies and follow up on estimates."),
         ("/industrias/hvac/" if es else "/en/industries/hvac/", "HVAC", "Atienda el volumen de temporada alta, mantenga mantenimientos al día y dé seguimiento a estimados." if es else "Handle peak-season calls, keep maintenance visits on schedule and follow up on estimates."),
-        ("/industrias/tratamiento-de-agua/" if es else "/en/industries/water-treatment/", "Tratamiento de agua" if es else "Water Treatment", "Convierta consultas en citas, agende pruebas de agua y envíe recordatorios de filtros." if es else "Turn inquiries into consultations, schedule water tests and send filter reminders."),
+        ("/industrias/electricistas/" if es else "/en/industries/electrical/", "Electricistas" if es else "Electricians", "Conteste apagones y fallas de panel, enrute emergencias y dé seguimiento a estimados." if es else "Answer outage and panel calls, route emergencies and follow up on estimates."),
+        ("/industrias/techos-y-roofing/" if es else "/en/industries/roofing/", "Techos y roofing" if es else "Roofing", "Conteste filtraciones, agende inspecciones y dé seguimiento a estimados de techo." if es else "Answer leak calls, book inspections and follow up on roofing estimates."),
+        ("/industrias/jardineria-y-paisajismo/" if es else "/en/industries/landscaping/", "Jardinería y paisajismo" if es else "Landscaping", "Llene rutas de mantenimiento y dé seguimiento a estimados de paisajismo." if es else "Fill maintenance routes and follow up on landscaping estimates."),
     ]
     ind_html = "".join(f'<li class="aia-card">{CHECK}<h3><a href="{h}">{e(n)}</a></h3><p>{e(d)}</p></li>' for h, n, d in industries)
+    ind_more = (
+        f'<p class="aia-intro"><a href="{"/industrias/" if es else "/en/industries/"}">{"Vea todos los oficios e industrias que atendemos" if es else "See every trade and industry we serve"}</a></p>'
+    )
 
     privacy = "/privacidad/" if es else "/en/privacy/"
     resources = "/recursos-ai/" if es else "/en/ai-resources/"
@@ -295,7 +301,7 @@ def hub_page(path):
           <label>Email<input type="email" name="email" autocomplete="email" required></label>
           <label>Teléfono <small>(opcional)</small><input type="tel" name="phone" autocomplete="tel"></label>
           <label>Nombre del negocio <small>(opcional)</small><input name="company" autocomplete="organization"></label>
-          <label>Industria<select name="industry"><option>Concesionario de autos</option><option>Plomería</option><option>HVAC</option><option>Tratamiento de agua</option><option>Salud o dental</option><option>Bienes raíces</option><option>Servicios profesionales</option><option>Comercio</option><option>Restaurante</option><option>Otra</option></select></label>
+          <label>Industria<select name="industry"><option>Concesionario de autos</option><option>Plomería</option><option>HVAC</option><option>Electricistas</option><option>Soldadura</option><option>Jardinería y paisajismo</option><option>Techos y roofing</option><option>Puertas de garaje</option><option>Servicio de piscinas</option><option>Control de plagas</option><option>Pintura</option><option>Remodelación</option><option>Reparación de enseres</option><option>Cerrajería</option><option>Handyman</option><option>Alarmas y seguridad</option><option>Pozos sépticos e irrigación</option><option>Tratamiento de agua</option><option>Salud o dental</option><option>Bienes raíces</option><option>Servicios profesionales</option><option>Comercio</option><option>Restaurante</option><option>Otra</option></select></label>
           <label>Número de empleados<select name="employees"><option>1–5</option><option>6–20</option><option>21–50</option><option>51–200</option><option>Más de 200</option></select></label>
           <label>Software que usa hoy <small>(opcional)</small><input name="software" placeholder="Por ejemplo: CRM, Google Workspace, QuickBooks"></label>
           <label>Me gustaría<select name="request" id="req"><option>Una evaluación de AI gratis</option><option>Una propuesta personalizada</option><option>Un demo de voz con AI</option><option>Una llamada de consulta</option></select></label>
@@ -353,7 +359,7 @@ def hub_page(path):
           <label>Email<input type="email" name="email" autocomplete="email" required></label>
           <label>Phone <small>(optional)</small><input type="tel" name="phone" autocomplete="tel"></label>
           <label>Business name <small>(optional)</small><input name="company" autocomplete="organization"></label>
-          <label>Industry<select name="industry"><option>Auto dealership</option><option>Plumbing</option><option>HVAC</option><option>Water treatment</option><option>Healthcare or dental</option><option>Real estate</option><option>Professional services</option><option>Retail</option><option>Restaurant</option><option>Other</option></select></label>
+          <label>Industry<select name="industry"><option>Auto dealership</option><option>Plumbing</option><option>HVAC</option><option>Electrical</option><option>Welding</option><option>Landscaping</option><option>Roofing</option><option>Garage doors</option><option>Pool service</option><option>Pest control</option><option>Painting</option><option>Remodeling</option><option>Appliance repair</option><option>Locksmith</option><option>Handyman</option><option>Alarm and security</option><option>Septic and irrigation</option><option>Water treatment</option><option>Healthcare or dental</option><option>Real estate</option><option>Professional services</option><option>Retail</option><option>Restaurant</option><option>Other</option></select></label>
           <label>Number of employees<select name="employees"><option>1–5</option><option>6–20</option><option>21–50</option><option>51–200</option><option>More than 200</option></select></label>
           <label>Business software you use today <small>(optional)</small><input name="software" placeholder="For example: CRM, Google Workspace, QuickBooks"></label>
           <label>I would like<select name="request" id="req"><option>A Free AI Business Assessment</option><option>A personalized proposal</option><option>A live AI voice demo</option><option>A consultation call</option></select></label>
@@ -400,7 +406,7 @@ def hub_page(path):
         res_links = f'''<section class="page-section"><div class="wrap"><p class="eyebrow">AI Resources</p><h2>Practical guides for business owners</h2><ul class="aia-linklist aia-linklist--grid"><li><a href="/en/ai-resources/small-business-ai-automation-guide/">The Small Business AI Automation Guide</a></li><li><a href="/en/ai-resources/ai-receptionist-guide/">The 24/7 AI Receptionist Guide</a></li><li><a href="/en/ai-resources/how-to-estimate-ai-roi/">How to Estimate the ROI of AI Automation</a></li><li><a href="/en/ai-resources/preparing-your-team-for-ai/">Preparing Your Team for AI Automation</a></li><li><a href="/en/ai-resources/ai-agents-vs-chatbots/">AI Agents vs. Traditional Chatbots</a></li></ul><p><a class="btn-link" href="{resources}">Visit the AI Resource Center</a></p></div></section>'''
 
     crumb_items = [(home, "Inicio" if es else "Home"), (None, "AI y Automatización" if es else "AI & Automation")]
-    body = hero(path, "AI Business Solutions" if not es else "Soluciones de AI para negocios", h1, lead, crumb_items) + f'<main id="contenido">{body_mid}{demo_block}<section class="page-section" id="industries"><div class="wrap"><p class="eyebrow">{"Industrias" if es else "Industries"}</p><h2>{"Soluciones para negocios en Puerto Rico" if es else "Solutions for Puerto Rico businesses"}</h2><ul class="aia-grid aia-grid--2">{ind_html}</ul></div></section>{process}{trust}{faq_html(faq, "Preguntas frecuentes" if es else "Frequently asked questions")}{res_links}{form}</main>'
+    body = hero(path, "AI Business Solutions" if not es else "Soluciones de AI para negocios", h1, lead, crumb_items) + f'<main id="contenido">{body_mid}{demo_block}<section class="page-section" id="industries"><div class="wrap"><p class="eyebrow">{"Industrias" if es else "Industries"}</p><h2>{"Soluciones para negocios en Puerto Rico" if es else "Solutions for Puerto Rico businesses"}</h2><ul class="aia-grid aia-grid--2">{ind_html}</ul>{ind_more}</div></section>{process}{trust}{faq_html(faq, "Preguntas frecuentes" if es else "Frequently asked questions")}{res_links}{form}</main>'
     extra_ld = ld_graph(
         service_ld(path, "AI y Automatización" if es else "AI & Automation", desc),
         crumbs_ld([(home, "Inicio" if es else "Home"), (path, "AI y Automatización" if es else "AI & Automation")]),
@@ -627,20 +633,48 @@ def industry_page(path, data):
 def industries_hub(path):
     es = lang_of(path) == "es"
     home = "/" if es else "/en/"
-    items = [
-        ("/industrias/concesionarios-de-autos/" if es else "/en/industries/auto-dealers/", "Concesionarios de autos" if es else "Auto Dealers", "Responda leads de internet en minutos, conteste preguntas de inventario y agende más citas, en español e inglés." if es else "Respond to internet leads in minutes, answer inventory questions and set more appointments, in English and Spanish."),
-        ("/industrias/plomeria/" if es else "/en/industries/plumbing/", "Plomería" if es else "Plumbing", "Conteste cada llamada de servicio, enrute emergencias y dé seguimiento a cada estimado." if es else "Answer every service call, route emergencies and follow up on every estimate."),
-        ("/industrias/hvac/" if es else "/en/industries/hvac/", "HVAC", "Atienda el volumen de temporada, mantenga mantenimientos al día y dé seguimiento a estimados de sistemas." if es else "Handle peak-season volume, keep maintenance on schedule and follow up on system estimates."),
-        ("/industrias/tratamiento-de-agua/" if es else "/en/industries/water-treatment/", "Tratamiento de agua" if es else "Water Treatment", "Convierta consultas en citas calificadas, agende pruebas de agua y envíe recordatorios de filtros y servicio." if es else "Turn inquiries into qualified appointments, schedule water tests and send filter and service reminders."),
-    ]
-    cards_html = "".join(f'<li class="aia-card">{CHECK}<h3><a href="{h}">{e(n)}</a></h3><p>{e(d)}</p><a class="aia-more" href="{h}">{"Conocer más" if es else "Learn more"} →</a></li>' for h, n, d in items)
-    title = "AI por Industria en Puerto Rico | OjO Marketing Group" if es else "AI Automation by Industry in Puerto Rico | OjO Marketing Group"
-    desc = "AI y automatización para concesionarios, plomería, HVAC y tratamiento de agua en Puerto Rico." if es else "AI automation for auto dealers, plumbing, HVAC and water treatment companies in Puerto Rico."
-    h1 = "AI y automatización por industria en Puerto Rico" if es else "AI Automation by Industry in Puerto Rico"
-    lead = "Soluciones prácticas diseñadas alrededor de cómo trabaja su industria, desde la primera llamada hasta el seguimiento. Para negocios en San Juan, Bayamón, Caguas, Ponce, Mayagüez y toda la isla." if es else "Practical AI solutions designed around the way your industry works, from the first call to the follow-up. For businesses in San Juan, Bayamón, Caguas, Ponce, Mayagüez and across the island."
-    crumb = [(home, "Inicio" if es else "Home"), (None, "Industrias" if es else "Industries")]
+    more_label = "Conocer más" if es else "Learn more"
+    sections = []
+    for cat in HUB_CATEGORIES:
+        heading = cat["es"] if es else cat["en"]
+        cards = []
+        for es_href, en_href, es_name, en_name, es_blurb, en_blurb in cat["items"]:
+            href = es_href if es else en_href
+            name = es_name if es else en_name
+            blurb = es_blurb if es else en_blurb
+            cards.append(
+                f'<li class="aia-card">{CHECK}<h3><a href="{href}">{e(name)}</a></h3><p>{e(blurb)}</p><a class="aia-more" href="{href}">{more_label} →</a></li>'
+            )
+        sections.append(
+            f'<section class="page-section"><div class="wrap"><p class="eyebrow">{"Industrias" if es else "Industries"}</p><h2>{e(heading)}</h2><ul class="aia-grid aia-grid--2">{"".join(cards)}</ul></div></section>'
+        )
+    more_items = "".join(f"<li>{e(es_name if es else en_name)}</li>" for es_name, en_name in MORE_TRADES)
+    assess = "/inteligencia-artificial/#assessment" if es else "/en/ai-automation/#assessment"
+    more_heading = "Más Oficios que Atendemos" if es else "More Trades We Serve"
+    more_lead = (
+        "También ayudamos a estos oficios y contratistas de servicio en Puerto Rico. Si su negocio no tiene página propia todavía, pida una evaluación de AI gratis y le recomendamos próximos pasos."
+        if es
+        else "We also help these trades and service contractors in Puerto Rico. If your business does not have its own page yet, request a free AI Business Assessment and we will recommend next steps."
+    )
+    more_cta = "Pida su evaluación de AI gratis" if es else "Get Your Free AI Business Assessment"
     extra_note = "¿No ve su industria? También ayudamos a oficinas de salud, bienes raíces, seguros, servicios profesionales, comercio y administración de propiedades." if es else "Don’t see your industry? We also help healthcare offices, real estate, insurance, professional services, retail and property management."
-    body = hero(path, "Industrias" if es else "Industries", h1, lead, crumb, ("/inteligencia-artificial/#assessment" if es else "/en/ai-automation/#assessment")) + f'<main id="contenido"><section class="page-section"><div class="wrap"><ul class="aia-grid aia-grid--2">{cards_html}</ul><p class="aia-intro">{e(extra_note)}</p></div></section>{cta_band(path)}</main>'
+    sections.append(
+        f'<section class="page-section" id="mas-oficios"><div class="wrap"><p class="eyebrow">{"Oficios" if es else "Trades"}</p><h2>{e(more_heading)}</h2><p class="aia-intro">{e(more_lead)}</p><ul class="feature-list">{more_items}</ul><p class="aia-intro">{e(extra_note)}</p><p class="svc-cta"><a class="btn-ink" href="{assess}">{more_cta}</a></p></div></section>'
+    )
+    title = "AI por Industria en Puerto Rico | OjO Marketing Group" if es else "AI Automation by Industry in Puerto Rico | OjO Marketing Group"
+    desc = (
+        "AI y automatización para oficios y contratistas en Puerto Rico: plomería, HVAC, electricistas, techos, jardinería, soldadura y más."
+        if es
+        else "AI automation for trades and contractors in Puerto Rico: plumbing, HVAC, electrical, roofing, landscaping, welding and more."
+    )
+    h1 = "AI y automatización por industria en Puerto Rico" if es else "AI Automation by Industry in Puerto Rico"
+    lead = (
+        "Soluciones prácticas para oficios del hogar, servicios exteriores, talleres especializados y concesionarios, desde la primera llamada hasta el seguimiento. Para negocios en San Juan, Bayamón, Guaynabo, Carolina, Caguas, Ponce, Mayagüez y toda la isla."
+        if es
+        else "Practical AI solutions for home trades, exterior services, specialty shops and auto dealers, from the first call to the follow-up. For businesses in San Juan, Bayamón, Guaynabo, Carolina, Caguas, Ponce, Mayagüez and across the island."
+    )
+    crumb = [(home, "Inicio" if es else "Home"), (None, "Industrias" if es else "Industries")]
+    body = hero(path, "Industrias" if es else "Industries", h1, lead, crumb, assess) + f'<main id="contenido">{"".join(sections)}{cta_band(path)}</main>'
     extra = ld_graph(
         {"@type": "CollectionPage", "name": h1, "description": desc, "url": SITE + path, "inLanguage": "es-PR" if es else "en", "publisher": BUSINESS},
         crumbs_ld([(home, "Inicio" if es else "Home"), (path, "Industrias" if es else "Industries")]),
@@ -721,6 +755,9 @@ add_ind("/industrias/tratamiento-de-agua/", "/en/industries/water-treatment/",
      "kpis": ["Inquiry response time", "Consultations booked", "Qualified appointment rate", "Proposal follow-up completion", "Service reminders delivered", "Customer retention"],
      "faq": [("Can the AI explain water quality issues?", "It can share your approved educational information. Testing and treatment recommendations should come from your qualified team."), ("Can it schedule recurring services?", "Yes. Recurring filter changes, salt deliveries and maintenance visits suit automated reminders and scheduling."), ("Can it help existing customers too?", "Yes. It can answer service questions, take requests and route issues to your service team.")]},
 )
+
+for es_path, en_path, es_data, en_data in NEW_INDUSTRIES:
+    add_ind(es_path, en_path, es_data, en_data)
 
 
 def resources_hub(path):

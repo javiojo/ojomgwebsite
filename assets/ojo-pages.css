@@ -486,6 +486,7 @@
       position: relative;
       padding: 0.7rem 0.85rem 0.7rem 2.1rem;
       background: var(--white);
+      color: var(--ink);
       border: 3px solid var(--ink);
       border-radius: 10px;
       font-weight: 900;

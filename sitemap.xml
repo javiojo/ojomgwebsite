@@ -225,6 +225,202 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/industrias/tratamiento-de-agua/"/>
   </url>
   <url>
+    <loc>https://ojomg.com/industrias/electricistas/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/industrias/electricistas/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/industries/electrical/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/industrias/electricistas/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/en/industries/electrical/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/industrias/electricistas/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/industries/electrical/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/industrias/electricistas/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/industrias/soldadura/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/industrias/soldadura/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/industries/welding/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/industrias/soldadura/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/en/industries/welding/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/industrias/soldadura/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/industries/welding/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/industrias/soldadura/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/industrias/jardineria-y-paisajismo/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/industrias/jardineria-y-paisajismo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/industries/landscaping/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/industrias/jardineria-y-paisajismo/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/en/industries/landscaping/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/industrias/jardineria-y-paisajismo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/industries/landscaping/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/industrias/jardineria-y-paisajismo/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/industrias/techos-y-roofing/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/industrias/techos-y-roofing/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/industries/roofing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/industrias/techos-y-roofing/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/en/industries/roofing/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/industrias/techos-y-roofing/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/industries/roofing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/industrias/techos-y-roofing/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/industrias/puertas-de-garaje/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/industrias/puertas-de-garaje/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/industries/garage-doors/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/industrias/puertas-de-garaje/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/en/industries/garage-doors/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/industrias/puertas-de-garaje/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/industries/garage-doors/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/industrias/puertas-de-garaje/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/industrias/servicio-de-piscinas/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/industrias/servicio-de-piscinas/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/industries/pool-service/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/industrias/servicio-de-piscinas/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/en/industries/pool-service/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/industrias/servicio-de-piscinas/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/industries/pool-service/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/industrias/servicio-de-piscinas/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/industrias/control-de-plagas/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/industrias/control-de-plagas/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/industries/pest-control/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/industrias/control-de-plagas/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/en/industries/pest-control/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/industrias/control-de-plagas/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/industries/pest-control/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/industrias/control-de-plagas/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/industrias/pintura/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/industrias/pintura/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/industries/painting/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/industrias/pintura/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/en/industries/painting/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/industrias/pintura/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/industries/painting/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/industrias/pintura/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/industrias/remodelacion/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/industrias/remodelacion/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/industries/remodeling/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/industrias/remodelacion/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/en/industries/remodeling/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/industrias/remodelacion/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/industries/remodeling/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/industrias/remodelacion/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/industrias/reparacion-de-enseres/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/industrias/reparacion-de-enseres/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/industries/appliance-repair/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/industrias/reparacion-de-enseres/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/en/industries/appliance-repair/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/industrias/reparacion-de-enseres/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/industries/appliance-repair/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/industrias/reparacion-de-enseres/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/industrias/cerrajeria/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/industrias/cerrajeria/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/industries/locksmith/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/industrias/cerrajeria/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/en/industries/locksmith/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/industrias/cerrajeria/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/industries/locksmith/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/industrias/cerrajeria/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/industrias/handyman/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/industrias/handyman/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/industries/handyman/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/industrias/handyman/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/en/industries/handyman/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/industrias/handyman/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/industries/handyman/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/industrias/handyman/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/industrias/alarmas-y-seguridad/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/industrias/alarmas-y-seguridad/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/industries/alarm-security/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/industrias/alarmas-y-seguridad/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/en/industries/alarm-security/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/industrias/alarmas-y-seguridad/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/industries/alarm-security/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/industrias/alarmas-y-seguridad/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/industrias/pozos-septicos-e-irrigacion/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/industrias/pozos-septicos-e-irrigacion/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/industries/septic-irrigation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/industrias/pozos-septicos-e-irrigacion/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/en/industries/septic-irrigation/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/industrias/pozos-septicos-e-irrigacion/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/industries/septic-irrigation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/industrias/pozos-septicos-e-irrigacion/"/>
+  </url>
+  <url>
     <loc>https://ojomg.com/recursos-ai/</loc>
     <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/recursos-ai/"/>
