@@ -40,7 +40,7 @@ PAIRS = {
     "/industrias/": "/en/industries/",
     "/industrias/concesionarios-de-autos/": "/en/industries/auto-dealers/",
     "/industrias/plomeria/": "/en/industries/plumbing/",
-    "/industrias/hvac/": "/en/industries/hvac/",
+    "/industrias/aire-acondicionado/": "/en/industries/air-conditioning/",
     "/industrias/tratamiento-de-agua/": "/en/industries/water-treatment/",
     "/industrias/electricistas/": "/en/industries/electrical/",
     "/industrias/soldadura/": "/en/industries/welding/",
