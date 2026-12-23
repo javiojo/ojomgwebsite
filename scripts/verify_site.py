@@ -148,6 +148,12 @@ def main():
     widget_js = open(os.path.join(ROOT, "assets", "ojo-ai-widget.js"), encoding="utf-8").read()
     if 'disable-banner' not in widget_js:
         errors.append("ojo-ai-widget.js missing disable-banner")
+    if "Powered by OjO Marketing Group" not in widget_js:
+        errors.append("ojo-ai-widget.js missing OjO attribution text")
+    if 'https://ojomg.com/' not in widget_js:
+        errors.append("ojo-ai-widget.js missing OjO attribution link")
+    if "data-ojo-powered" not in widget_js:
+        errors.append("ojo-ai-widget.js missing OjO attribution badge")
     tools_js = open(os.path.join(ROOT, "assets", "ojo-ai-tools.js"), encoding="utf-8").read()
     if 'disable-banner' not in tools_js:
         errors.append("ojo-ai-tools.js demo widgets missing disable-banner")
