@@ -2,54 +2,394 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://ojomg.com/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/"/>
   </url>
   <url>
     <loc>https://ojomg.com/en/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/"/>
   </url>
   <url>
-    <loc>https://ojomg.com/diseno-de-paginas-web/</loc>
-    <lastmod>2026-12-21</lastmod>
-  </url>
-  <url>
-    <loc>https://ojomg.com/seo-puerto-rico/</loc>
-    <lastmod>2026-12-21</lastmod>
-  </url>
-  <url>
-    <loc>https://ojomg.com/rotulacion-y-letreros/</loc>
-    <lastmod>2026-12-21</lastmod>
-  </url>
-  <url>
-    <loc>https://ojomg.com/manejo-de-redes-sociales/</loc>
-    <lastmod>2026-12-21</lastmod>
-  </url>
-  <url>
-    <loc>https://ojomg.com/google-workspace/</loc>
-    <lastmod>2026-12-21</lastmod>
-  </url>
-  <url>
-    <loc>https://ojomg.com/inteligencia-artificial/</loc>
-    <lastmod>2026-12-21</lastmod>
-  </url>
-  <url>
     <loc>https://ojomg.com/portafolio/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/portafolio/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/portfolio/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/portafolio/"/>
   </url>
   <url>
     <loc>https://ojomg.com/en/portfolio/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/portafolio/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/portfolio/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/portafolio/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/inteligencia-artificial/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/inteligencia-artificial/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/ai-automation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/inteligencia-artificial/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/en/ai-automation/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/inteligencia-artificial/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/ai-automation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/inteligencia-artificial/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/inteligencia-artificial/ai-receptionist/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/inteligencia-artificial/ai-receptionist/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/ai-automation/ai-receptionist/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/inteligencia-artificial/ai-receptionist/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/en/ai-automation/ai-receptionist/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/inteligencia-artificial/ai-receptionist/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/ai-automation/ai-receptionist/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/inteligencia-artificial/ai-receptionist/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/inteligencia-artificial/ai-voice-agents/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/inteligencia-artificial/ai-voice-agents/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/ai-automation/ai-voice-agents/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/inteligencia-artificial/ai-voice-agents/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/en/ai-automation/ai-voice-agents/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/inteligencia-artificial/ai-voice-agents/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/ai-automation/ai-voice-agents/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/inteligencia-artificial/ai-voice-agents/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/inteligencia-artificial/ai-website-assistants/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/inteligencia-artificial/ai-website-assistants/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/ai-automation/ai-website-assistants/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/inteligencia-artificial/ai-website-assistants/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/en/ai-automation/ai-website-assistants/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/inteligencia-artificial/ai-website-assistants/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/ai-automation/ai-website-assistants/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/inteligencia-artificial/ai-website-assistants/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/inteligencia-artificial/ai-sales-automation/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/inteligencia-artificial/ai-sales-automation/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/ai-automation/ai-sales-automation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/inteligencia-artificial/ai-sales-automation/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/en/ai-automation/ai-sales-automation/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/inteligencia-artificial/ai-sales-automation/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/ai-automation/ai-sales-automation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/inteligencia-artificial/ai-sales-automation/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/inteligencia-artificial/workflow-automation/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/inteligencia-artificial/workflow-automation/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/ai-automation/workflow-automation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/inteligencia-artificial/workflow-automation/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/en/ai-automation/workflow-automation/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/inteligencia-artificial/workflow-automation/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/ai-automation/workflow-automation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/inteligencia-artificial/workflow-automation/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/inteligencia-artificial/ai-marketing-automation/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/inteligencia-artificial/ai-marketing-automation/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/ai-automation/ai-marketing-automation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/inteligencia-artificial/ai-marketing-automation/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/en/ai-automation/ai-marketing-automation/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/inteligencia-artificial/ai-marketing-automation/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/ai-automation/ai-marketing-automation/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/inteligencia-artificial/ai-marketing-automation/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/inteligencia-artificial/ai-business-intelligence/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/inteligencia-artificial/ai-business-intelligence/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/ai-automation/ai-business-intelligence/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/inteligencia-artificial/ai-business-intelligence/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/en/ai-automation/ai-business-intelligence/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/inteligencia-artificial/ai-business-intelligence/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/ai-automation/ai-business-intelligence/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/inteligencia-artificial/ai-business-intelligence/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/inteligencia-artificial/ai-consulting-integration/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/inteligencia-artificial/ai-consulting-integration/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/ai-automation/ai-consulting-integration/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/inteligencia-artificial/ai-consulting-integration/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/en/ai-automation/ai-consulting-integration/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/inteligencia-artificial/ai-consulting-integration/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/ai-automation/ai-consulting-integration/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/inteligencia-artificial/ai-consulting-integration/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/industrias/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/industrias/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/industries/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/industrias/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/en/industries/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/industrias/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/industries/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/industrias/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/industrias/concesionarios-de-autos/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/industrias/concesionarios-de-autos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/industries/auto-dealers/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/industrias/concesionarios-de-autos/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/en/industries/auto-dealers/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/industrias/concesionarios-de-autos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/industries/auto-dealers/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/industrias/concesionarios-de-autos/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/industrias/plomeria/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/industrias/plomeria/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/industries/plumbing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/industrias/plomeria/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/en/industries/plumbing/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/industrias/plomeria/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/industries/plumbing/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/industrias/plomeria/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/industrias/hvac/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/industrias/hvac/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/industries/hvac/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/industrias/hvac/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/en/industries/hvac/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/industrias/hvac/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/industries/hvac/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/industrias/hvac/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/industrias/tratamiento-de-agua/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/industrias/tratamiento-de-agua/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/industries/water-treatment/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/industrias/tratamiento-de-agua/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/en/industries/water-treatment/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/industrias/tratamiento-de-agua/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/industries/water-treatment/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/industrias/tratamiento-de-agua/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/recursos-ai/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/recursos-ai/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/ai-resources/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/recursos-ai/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/en/ai-resources/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/recursos-ai/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/ai-resources/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/recursos-ai/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/recursos-ai/guia-automatizacion-ai-pequenos-negocios/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/recursos-ai/guia-automatizacion-ai-pequenos-negocios/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/ai-resources/small-business-ai-automation-guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/recursos-ai/guia-automatizacion-ai-pequenos-negocios/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/en/ai-resources/small-business-ai-automation-guide/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/recursos-ai/guia-automatizacion-ai-pequenos-negocios/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/ai-resources/small-business-ai-automation-guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/recursos-ai/guia-automatizacion-ai-pequenos-negocios/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/recursos-ai/guia-ai-receptionist/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/recursos-ai/guia-ai-receptionist/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/ai-resources/ai-receptionist-guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/recursos-ai/guia-ai-receptionist/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/en/ai-resources/ai-receptionist-guide/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/recursos-ai/guia-ai-receptionist/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/ai-resources/ai-receptionist-guide/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/recursos-ai/guia-ai-receptionist/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/recursos-ai/como-estimar-el-roi-de-ai/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/recursos-ai/como-estimar-el-roi-de-ai/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/ai-resources/how-to-estimate-ai-roi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/recursos-ai/como-estimar-el-roi-de-ai/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/en/ai-resources/how-to-estimate-ai-roi/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/recursos-ai/como-estimar-el-roi-de-ai/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/ai-resources/how-to-estimate-ai-roi/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/recursos-ai/como-estimar-el-roi-de-ai/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/recursos-ai/preparar-su-equipo-para-ai/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/recursos-ai/preparar-su-equipo-para-ai/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/ai-resources/preparing-your-team-for-ai/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/recursos-ai/preparar-su-equipo-para-ai/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/en/ai-resources/preparing-your-team-for-ai/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/recursos-ai/preparar-su-equipo-para-ai/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/ai-resources/preparing-your-team-for-ai/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/recursos-ai/preparar-su-equipo-para-ai/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/recursos-ai/ai-agents-vs-chatbots/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/recursos-ai/ai-agents-vs-chatbots/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/ai-resources/ai-agents-vs-chatbots/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/recursos-ai/ai-agents-vs-chatbots/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/en/ai-resources/ai-agents-vs-chatbots/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/recursos-ai/ai-agents-vs-chatbots/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/ai-resources/ai-agents-vs-chatbots/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/recursos-ai/ai-agents-vs-chatbots/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/privacidad/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/privacidad/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/privacidad/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/en/privacy/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/privacidad/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/privacidad/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/diseno-de-paginas-web/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/diseno-de-paginas-web/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/web-design/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/diseno-de-paginas-web/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/en/web-design/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/diseno-de-paginas-web/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/web-design/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/diseno-de-paginas-web/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/seo-puerto-rico/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/seo-puerto-rico/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/seo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/seo-puerto-rico/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/en/seo/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/seo-puerto-rico/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/seo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/seo-puerto-rico/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/rotulacion-y-letreros/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/rotulacion-y-letreros/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/printing-and-signs/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/rotulacion-y-letreros/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/en/printing-and-signs/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/rotulacion-y-letreros/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/printing-and-signs/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/rotulacion-y-letreros/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/manejo-de-redes-sociales/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/manejo-de-redes-sociales/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/social-media/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/manejo-de-redes-sociales/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/en/social-media/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/manejo-de-redes-sociales/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/social-media/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/manejo-de-redes-sociales/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/google-workspace/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/google-workspace/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/google-workspace/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/google-workspace/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/en/google-workspace/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/google-workspace/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/google-workspace/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/google-workspace/"/>
   </url>
 </urlset>
