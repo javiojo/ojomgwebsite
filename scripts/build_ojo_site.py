@@ -484,12 +484,21 @@ AI_PAGES = {
 }
 
 
+
+def clip_lead(text, limit=110):
+    """Shorten a lead for the meta description without cutting a word in half."""
+    text = text.strip()
+    if len(text) <= limit:
+        return text
+    cut = text[:limit].rsplit(" ", 1)[0]
+    return cut.rstrip(" ,;:.") + "."
+
 def generic_ai(slug, es_short, en_short, es_lead, en_lead, es_bens, en_bens, es_feat, en_feat, es_ex, en_ex, es_faq, en_faq):
     return {
         "es": {
             "short": es_short,
             "title": f"{es_short} en Puerto Rico | OjO Marketing Group",
-            "desc": f"{es_short} para negocios en Puerto Rico. {es_lead[:110]} 787-448-9030.",
+            "desc": f"{es_short} para negocios en Puerto Rico. {clip_lead(es_lead)} 787-448-9030.",
             "h1": f"{es_short} para negocios en Puerto Rico",
             "lead": es_lead,
             "benefits": es_bens, "features": es_feat, "example": es_ex, "faq": es_faq,
@@ -497,7 +506,7 @@ def generic_ai(slug, es_short, en_short, es_lead, en_lead, es_bens, en_bens, es_
         "en": {
             "short": en_short,
             "title": f"{en_short} in Puerto Rico | OjO Marketing Group",
-            "desc": f"{en_short} for businesses in Puerto Rico. {en_lead[:110]} 787-448-9030.",
+            "desc": f"{en_short} for businesses in Puerto Rico. {clip_lead(en_lead)} 787-448-9030.",
             "h1": f"{en_short} for Puerto Rico Businesses",
             "lead": en_lead,
             "benefits": en_bens, "features": en_feat, "example": en_ex, "faq": en_faq,
