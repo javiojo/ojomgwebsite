@@ -235,6 +235,14 @@
     },
     {
      "@type": "Question",
+     "name": "¿Necesito ambos?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sí, para la mayoría de los negocios. El SEO hace que lo encuentren y lo posicionen en los resultados de búsqueda, y el AEO hace que lo nombren y lo citen en las respuestas de AI. Trabajan juntos, porque los motores de AI se basan en páginas que los buscadores ya pueden encontrar y en las que confían. Nuestros planes de SEO están preparados para AEO, con lo básico incluido, y el AEO está disponible como servicio aparte."
+     }
+    },
+    {
+     "@type": "Question",
      "name": "¿Garantizan que ChatGPT o Google AI Overviews recomienden mi negocio?",
      "acceptedAnswer": {
       "@type": "Answer",
@@ -1136,6 +1144,17 @@
     .aeo-compare h3 { font-size: 1.15rem; font-weight: 900; margin-bottom: 0.45rem; }
     .aeo-compare p { margin: 0; color: rgba(255,255,255,0.8); font-weight: 700; line-height: 1.55; }
     @media (min-width: 640px) { .aeo-compare { grid-template-columns: repeat(2, 1fr); } }
+
+    /* AEO vs. SEO comparison table */
+    .aeo-table-wrap { overflow-x: auto; margin: 1.2rem 0; -webkit-overflow-scrolling: touch; }
+    .aeo-table { width: 100%; min-width: 36rem; border-collapse: collapse; background: var(--panel); color: var(--white); border: 4px solid var(--ink); border-radius: 14px; }
+    .aeo-table th, .aeo-table td { border: 2px solid var(--ink); padding: 0.75rem 0.85rem; text-align: left; vertical-align: top; line-height: 1.5; font-weight: 700; }
+    .aeo-table td { color: rgba(255,255,255,0.85); }
+    .aeo-table thead th { background: var(--ink); color: var(--white); font-weight: 900; }
+    .aeo-table thead th:nth-child(2) { border-top: 6px solid var(--cyan); }
+    .aeo-table thead th:nth-child(3) { border-top: 6px solid var(--pink); }
+    .aeo-table tbody th { color: var(--cyan); width: 20%; }
+    @media (max-width: 640px) { .aeo-table { min-width: 0; font-size: 0.85rem; } .aeo-table th, .aeo-table td { padding: 0.5rem 0.45rem; overflow-wrap: break-word; } .aeo-table tbody th { width: 24%; } }
 </style>
   <link rel="stylesheet" href="/assets/ojo-chrome.css">
 </head>
@@ -1188,7 +1207,7 @@
       <a class="svc-logo" href="/"><picture><source type="image/webp" srcset="/assets/logo.webp"><img src="/assets/logo.png" width="784" height="467" alt="OjO Marketing Group, inicio"></picture></a>
       <p class="crumbs"><a href="/">Inicio</a> / <a href="/#services">Servicios</a> / AEO (Answer Engine Optimization)</p>
       <h1 class="section-title svc-h1">AEO en Puerto Rico: que AI cite su negocio</h1>
-      <p class="svc-lead">AEO (Answer Engine Optimization) estructura el contenido y las señales de su marca para que Google AI Overviews, featured snippets, asistentes de voz, ChatGPT, Gemini, Perplexity y Claude citen y recomienden su negocio en Puerto Rico.</p>
+      <p class="svc-lead">El AEO (Answer Engine Optimization) estructura el contenido de su página web y las señales de su marca para que los answer engines de AI, como ChatGPT, Gemini, Perplexity y Google AI Overviews, puedan entender, citar y recomendar su negocio en Puerto Rico. Se apoya en el SEO, que logra que sus páginas se encuentren y se posicionen.</p>
       <div class="svc-cta">
         <a class="btn-ink" href="#contacto">Pida un estimado</a>
         <a class="btn-link" href="tel:+17874489030">Llame al 787-448-9030</a>
@@ -1209,11 +1228,13 @@
       </div>
     </section>
 
-    <section aria-labelledby="compare-h">
+    <section aria-labelledby="compare-h" id="aeo-vs-seo">
       <div class="wrap">
         <p class="eyebrow">SEO y AEO</p>
-        <h2 class="section-title" id="compare-h">SEO y AEO, lado a lado</h2>
-        <ul class="aeo-compare">
+        <h2 class="section-title" id="compare-h">AEO vs. SEO</h2>
+        <p class="svc-lead" style="margin-bottom:1.2rem">El AEO y el SEO son capas complementarias, no sustitutos. Los motores de AI toman información de páginas que los buscadores ya pueden encontrar y en las que confían, así que un SEO sólido es la base. El SEO hace que lo encuentren y lo posicionen. El AEO hace que lo nombren y lo citen en las respuestas de AI.</p>
+        <div class="aeo-table-wrap"><table class="aeo-table" aria-labelledby="compare-h"><thead><tr><th scope="col"></th><th scope="col">SEO</th><th scope="col">AEO</th></tr></thead><tbody><tr><th scope="row">Dónde aparece</th><td>En los resultados de búsqueda de Google y Bing, incluido Google Maps</td><td>En las respuestas de AI de ChatGPT, Gemini, Perplexity y Google AI Overviews, además de featured snippets y asistentes de voz</td></tr><tr><th scope="row">Objetivo principal</th><td>Que sus páginas se encuentren y se posicionen para que las personas hagan clic, llamen o visiten</td><td>Que su negocio sea nombrado y citado en la respuesta de AI</td></tr><tr><th scope="row">Qué optimiza</th><td>Sus páginas y sus listados locales, para rankings, clics y tráfico</td><td>Respuestas claras y menciones de marca que las herramientas de AI pueden citar</td></tr><tr><th scope="row">Palancas clave</th><td>Rastreo, indexación, relevancia en la página, señales locales, contenido útil y enlaces</td><td>Contenido answer-first y FAQs, schema y datos del negocio consistentes, y menciones confiables en directorios, sitios de reseñas y listas de &ldquo;best of&rdquo;</td></tr><tr><th scope="row">Cómo se mide el éxito</th><td>Rankings, clics y tráfico orgánico</td><td>Citas y menciones en ChatGPT, Gemini, Perplexity y Google AI Overviews, además de visitas referidas por AI</td></tr></tbody></table></div>
+        <ul class="aeo-compare" style="margin-top:1.2rem">
           <li>
             <h3>SEO</h3>
             <p>Posiciona sus páginas en Google y Google Maps para que las personas que buscan su servicio hagan clic, llamen o visiten. Mide consultas, impresiones e indexación.</p>
@@ -1223,7 +1244,7 @@
             <p>Estructura respuestas, schema y menciones para que los answer boxes y los motores de AI citen su negocio. Mide citas, share of voice, visitas referidas por AI y cobertura de prompts.</p>
           </li>
         </ul>
-        <p class="svc-lead" style="margin-top:1.2rem">El AEO es una capa sobre el SEO. Primero el sitio tiene que poder encontrarse; después se prepara para que la respuesta nombre a su marca.</p>
+        <p class="svc-lead" style="margin-top:1.2rem"><strong>Los mejores resultados se logran con ambos.</strong> Nuestros planes de <a href="/seo-puerto-rico/">SEO</a> están preparados para AEO (AEO-ready), con lo básico incluido, y el AEO es un servicio aparte para negocios que quieren trabajar específicamente en ser citados en las respuestas de AI.</p>
       </div>
     </section>
 
@@ -1232,12 +1253,12 @@
         <p class="eyebrow">Cómo trabajamos</p>
         <h2 class="section-title" id="proceso-h">El proceso, paso a paso</h2>
         <ol class="svc-steps">
-          <li><h3>1. Auditoría de citas y menciones</h3><p>Revisamos cómo aparece su negocio en Google, en el Perfil de Negocio y en respuestas de AI. Anotamos si el nombre, el teléfono y el área de servicio coinciden.</p></li>
+          <li><h3>1. AI Visibility Check</h3><p>Probamos las preguntas que hacen sus clientes en ChatGPT, Gemini, Perplexity y Google AI Overviews, y revisamos cómo aparece su negocio en Google y en el Perfil de Negocio. Anotamos si su negocio es citado o mencionado, y si el nombre, el teléfono y el área de servicio coinciden.</p></li>
           <li><h3>2. Preguntas reales de clientes</h3><p>Listamos lo que preguntan en Puerto Rico, en español e inglés: qué ofrece, dónde atiende, cómo es el proceso y cómo contactarlo.</p></li>
           <li><h3>3. Contenido answer-first</h3><p>Reescribimos o creamos pasajes que contestan primero, con FAQ y encabezados que un motor de AI pueda citar sin rodeos.</p></li>
           <li><h3>4. Schema y datos estructurados</h3><p>Añadimos o corregimos FAQPage, Organization, LocalBusiness y Service, alineados con el texto visible de la página.</p></li>
-          <li><h3>5. Entidad y menciones off-site</h3><p>Alineamos el Perfil de Negocio de Google, directorios y reseñas para que la marca cuente la misma historia dentro y fuera del sitio.</p></li>
-          <li><h3>6. Seguimiento mensual</h3><p>Medimos citas de AI, share of voice, visitas referidas por AI y cobertura de prompts. Ajustamos el plan según lo que aparece, no según una lista genérica.</p></li>
+          <li><h3>5. Entidad y menciones off-site</h3><p>Alineamos el Perfil de Negocio de Google, Bing Places, Apple Business Connect, directorios y reseñas para que la marca cuente la misma historia dentro y fuera del sitio, y trabajamos para ganar menciones en las listas de &ldquo;best of&rdquo; y sitios de reseñas que citan las herramientas de AI.</p></li>
+          <li><h3>6. Reporte mensual de menciones en AI</h3><p>Medimos citas de AI, share of voice, visitas referidas por AI y cobertura de prompts. Ajustamos el plan según lo que aparece, no según una lista genérica.</p></li>
         </ol>
       </div>
     </section>
@@ -1250,13 +1271,12 @@
             <h2 class="section-title" id="incluye-h" style="color:var(--ink);text-shadow:none;max-width:none">Lo que hacemos por usted</h2>
           </div>
           <ul class="feature-list">
-            <li>Auditoría de cómo aparece su negocio en respuestas de AI y answer boxes</li>
-            <li>Pasajes answer-first y FAQ en las páginas de servicio</li>
-            <li>Schema: FAQPage, Organization, LocalBusiness y Service</li>
-            <li>Encabezados semánticos y estructura de contenido</li>
-            <li>Consistencia de entidad: nombre, teléfono, área y Perfil de Negocio de Google</li>
-            <li>Menciones off-site: directorios, reseñas y perfiles</li>
-            <li>Seguimiento de citas de AI, share of voice, visitas referidas por AI y cobertura de prompts</li>
+            <li>AI Visibility Check: probamos las preguntas de sus clientes en ChatGPT, Gemini, Perplexity y Google AI Overviews</li>
+            <li>Contenido answer-first y FAQ en las páginas de servicio, con encabezados semánticos</li>
+            <li>Schema y consistencia de entidad: FAQPage, Organization, LocalBusiness y Service, con el mismo nombre, teléfono y área en todo su sitio</li>
+            <li>Perfil de Negocio de Google, Bing Places, Apple Business Connect y listados en directorios</li>
+            <li>Menciones y reseñas en las listas de &ldquo;best of&rdquo;, sitios de reseñas y directorios que citan las herramientas de AI</li>
+            <li>Reporte mensual de menciones en AI: citas, menciones, share of voice, visitas referidas por AI y cobertura de prompts</li>
           </ul>
           <a class="btn-ink" href="#contacto">Hablemos de su proyecto</a>
         </article>
@@ -1268,14 +1288,15 @@
         <p class="eyebrow">Entregables</p>
         <h2 class="section-title" id="entrega-h">Lo que recibe su negocio</h2>
         <ul class="feature-list">
-            <li>Auditoría de citas, menciones y consistencia de la marca</li>
+            <li>AI Visibility Check: citas, menciones y consistencia de la marca en los motores de AI</li>
             <li>Lista de preguntas que sus clientes hacen en Puerto Rico</li>
             <li>Páginas o pasajes answer-first, con FAQ visible</li>
             <li>Schema FAQPage, Organization, LocalBusiness y Service</li>
-            <li>Recomendaciones para el Perfil de Negocio de Google, directorios y reseñas</li>
-            <li>Reporte mensual: citas, share of voice, visitas referidas por AI y próximos pasos</li>
+            <li>Recomendaciones para el Perfil de Negocio de Google, Bing Places, Apple Business Connect, directorios y reseñas</li>
+            <li>Reporte mensual de menciones en AI: citas, menciones, share of voice, visitas referidas por AI y próximos pasos</li>
             <li>Coordinación con su <a href="/seo-puerto-rico/">SEO</a> y con su página web</li>
         </ul>
+        <p class="svc-lead" style="margin-top:1.2rem">Somos claros con el alcance. Google indica que sus AI Overviews y AI Mode no necesitan markup especial, solo buen contenido indexado y elegible para aparecer en la búsqueda. El schema ayuda a describir su negocio con claridad y tiene que coincidir con lo que ven los visitantes. Nadie puede garantizar que una herramienta de AI cite o recomiende un negocio.</p>
       </div>
     </section>
 
@@ -1316,6 +1337,7 @@
         <ul class="grid">
           <li class="card"><h3>¿Qué es AEO?</h3><p>AEO (Answer Engine Optimization) estructura el contenido y las señales de su marca para que Google AI Overviews, featured snippets, asistentes de voz, ChatGPT, Gemini, Perplexity y Claude citen y recomienden su negocio.</p></li>
           <li class="card"><h3>¿AEO reemplaza al SEO?</h3><p>El AEO es una capa sobre el SEO. El SEO busca que sus páginas aparezcan en los resultados para que alguien haga clic. El AEO se apoya en ese trabajo y añade respuestas claras, schema y menciones consistentes para que los motores de AI citen la marca.</p></li>
+          <li class="card"><h3>¿Necesito ambos?</h3><p>Sí, para la mayoría de los negocios. El SEO hace que lo encuentren y lo posicionen en los resultados de búsqueda, y el AEO hace que lo nombren y lo citen en las respuestas de AI. Trabajan juntos, porque los motores de AI se basan en páginas que los buscadores ya pueden encontrar y en las que confían. Nuestros planes de SEO están preparados para AEO, con lo básico incluido, y el AEO está disponible como servicio aparte.</p></li>
           <li class="card"><h3>¿Garantizan que ChatGPT o Google AI Overviews recomienden mi negocio?</h3><p>No. Nadie puede garantizar una cita en un motor de AI. Sí podemos ordenar el contenido, el schema y las menciones para que su negocio sea más fácil de entender y de citar.</p></li>
           <li class="card"><h3>¿Qué motores de respuesta cubren?</h3><p>Trabajamos las superficies donde la gente pide una respuesta: Google AI Overviews, featured snippets, asistentes de voz, ChatGPT, Gemini, Perplexity y Claude.</p></li>
           <li class="card"><h3>¿Necesito una página nueva para hacer AEO?</h3><p>No siempre. Primero revisamos su sitio actual, el SEO y las menciones de la marca. Si una página de servicio no contesta con claridad, la reescribimos o creamos la que falte.</p></li>

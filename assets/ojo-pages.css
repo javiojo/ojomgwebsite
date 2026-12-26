@@ -955,3 +955,14 @@
     @media (min-width: 980px) {
       .aia-grid--4 { grid-template-columns: repeat(4, 1fr); }
     }
+
+    /* AEO vs. SEO comparison table */
+    .aeo-table-wrap { overflow-x: auto; margin: 1.2rem 0; -webkit-overflow-scrolling: touch; }
+    .aeo-table { width: 100%; min-width: 36rem; border-collapse: collapse; background: var(--panel); color: var(--white); border: 4px solid var(--ink); border-radius: 14px; }
+    .aeo-table th, .aeo-table td { border: 2px solid var(--ink); padding: 0.75rem 0.85rem; text-align: left; vertical-align: top; line-height: 1.5; font-weight: 700; }
+    .aeo-table td { color: rgba(255,255,255,0.85); }
+    .aeo-table thead th { background: var(--ink); color: var(--white); font-weight: 900; }
+    .aeo-table thead th:nth-child(2) { border-top: 6px solid var(--cyan); }
+    .aeo-table thead th:nth-child(3) { border-top: 6px solid var(--pink); }
+    .aeo-table tbody th { color: var(--cyan); width: 20%; }
+    @media (max-width: 640px) { .aeo-table { min-width: 0; font-size: 0.85rem; } .aeo-table th, .aeo-table td { padding: 0.5rem 0.45rem; overflow-wrap: break-word; } .aeo-table tbody th { width: 24%; } }
