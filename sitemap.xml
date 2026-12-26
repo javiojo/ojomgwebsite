@@ -701,6 +701,20 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/seo-puerto-rico/"/>
   </url>
   <url>
+    <loc>https://ojomg.com/aeo-puerto-rico/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/aeo-puerto-rico/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/aeo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/aeo-puerto-rico/"/>
+  </url>
+  <url>
+    <loc>https://ojomg.com/en/aeo/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/aeo-puerto-rico/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ojomg.com/en/aeo/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ojomg.com/aeo-puerto-rico/"/>
+  </url>
+  <url>
     <loc>https://ojomg.com/rotulacion-y-letreros/</loc>
     <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="es" href="https://ojomg.com/rotulacion-y-letreros/"/>

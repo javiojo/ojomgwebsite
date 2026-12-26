@@ -841,6 +841,12 @@
     @media (min-width: 640px) {
       .svc-industries { grid-template-columns: repeat(2, 1fr); }
     }
+    .aeo-compare { list-style: none; display: grid; gap: 1rem; grid-template-columns: 1fr; }
+    .aeo-compare li { background: var(--panel); border: 4px solid var(--ink); border-top-width: 10px; border-top-color: var(--cyan); border-radius: 14px; padding: 1.25rem 1.2rem 1.3rem; box-shadow: 5px 5px 0 var(--ink); }
+    .aeo-compare li:nth-child(2) { border-top-color: var(--pink); }
+    .aeo-compare h3 { font-size: 1.15rem; font-weight: 900; margin-bottom: 0.45rem; }
+    .aeo-compare p { margin: 0; color: rgba(255,255,255,0.8); font-weight: 700; line-height: 1.55; }
+    @media (min-width: 640px) { .aeo-compare { grid-template-columns: repeat(2, 1fr); } }
 
     /* AI hub, industries, resources */
     .aia-intro { font-size: 1.08rem; font-weight: 700; line-height: 1.55; color: rgba(255,255,255,0.85); max-width: none; margin: 0 0 1.4rem; }

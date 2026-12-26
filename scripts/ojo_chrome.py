@@ -76,6 +76,7 @@ PAIRS = {
     "/privacidad/": "/en/privacy/",
     "/diseno-de-paginas-web/": "/en/web-design/",
     "/seo-puerto-rico/": "/en/seo/",
+    "/aeo-puerto-rico/": "/en/aeo/",
     "/rotulacion-y-letreros/": "/en/printing-and-signs/",
     "/manejo-de-redes-sociales/": "/en/social-media/",
     "/google-workspace/": "/en/google-workspace/",
@@ -119,9 +120,9 @@ def nav_html(path):
     other = counterpart(path)
     current_ai = path.startswith("/inteligencia-artificial/") or path.startswith("/en/ai-automation/")
     current_svc = path in (
-        "/diseno-de-paginas-web/", "/seo-puerto-rico/", "/rotulacion-y-letreros/",
+        "/diseno-de-paginas-web/", "/seo-puerto-rico/", "/aeo-puerto-rico/", "/rotulacion-y-letreros/",
         "/manejo-de-redes-sociales/", "/google-workspace/",
-        "/en/web-design/", "/en/seo/", "/en/printing-and-signs/",
+        "/en/web-design/", "/en/seo/", "/en/aeo/", "/en/printing-and-signs/",
         "/en/social-media/", "/en/google-workspace/",
     )
     ai_items = [("/inteligencia-artificial/" if es else "/en/ai-automation/", "Resumen" if es else "Overview")]
@@ -131,6 +132,7 @@ def nav_html(path):
     svc_items = [
         ("/diseno-de-paginas-web/" if es else "/en/web-design/", "Diseño de páginas web" if es else "Web Design"),
         ("/seo-puerto-rico/" if es else "/en/seo/", "SEO" if es else "SEO"),
+        ("/aeo-puerto-rico/" if es else "/en/aeo/", "AEO" if es else "AEO"),
         ("/manejo-de-redes-sociales/" if es else "/en/social-media/", "Social Media" if es else "Social Media"),
         ("/rotulacion-y-letreros/" if es else "/en/printing-and-signs/", "Impresos y rotulación" if es else "Printing & Signs"),
         ("/google-workspace/" if es else "/en/google-workspace/", "Google Workspace",),
