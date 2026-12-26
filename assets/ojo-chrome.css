@@ -162,3 +162,9 @@ h1,h2,.section-title,.svc-h1{max-width:none}
 .wrap.narrow{width:min(100% - 2.5rem, 68rem)}
 .contact-box .section-title{max-width:none}
 .contact-grid .contact-box .section-title{max-width:16ch}
+
+/* AEO answer-first summary */
+.aeo-answer{font-size:1rem;font-weight:700;line-height:1.6;margin:.9rem 0 1.1rem;padding-left:1rem;border-left:4px solid var(--yellow);max-width:none}
+.about-panel .aeo-answer{margin:.4rem 0 1rem}
+.aeo-faq{padding:clamp(2.5rem,6vw,4rem) 0}
+.aeo-faq .section-title,.aeo-faq h2{margin-bottom:1.25rem}
