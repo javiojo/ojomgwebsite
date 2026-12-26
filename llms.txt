@@ -26,6 +26,8 @@
 - [AI & Automation in English](https://ojomg.com/en/ai-automation/): English AI hub
 - [Diseño de páginas web](https://ojomg.com/diseno-de-paginas-web/): páginas web para negocios en Puerto Rico
 - [SEO en Puerto Rico](https://ojomg.com/seo-puerto-rico/): SEO local, técnico y de contenido
+- [AEO en Puerto Rico](https://ojomg.com/aeo-puerto-rico/): Answer Engine Optimization para aparecer en respuestas de AI
+- [AEO in English](https://ojomg.com/en/aeo/): English AEO service page
 - [Manejo de redes sociales](https://ojomg.com/manejo-de-redes-sociales/): contenido para Facebook, Instagram y otras redes
 - [Rotulación, letreros e impresos](https://ojomg.com/rotulacion-y-letreros/): rotulación de vehículos, letreros, banners e impresos
 - [Google Workspace](https://ojomg.com/google-workspace/): correo profesional con su dominio
